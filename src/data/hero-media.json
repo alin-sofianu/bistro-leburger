@@ -1,0 +1,14 @@
+{
+  "desktop": {
+    "src": "/videos/bistro-hero.mp4",
+    "poster": "/images/hero-poster.jpg",
+    "width": 1920,
+    "height": 1080
+  },
+  "mobile": {
+    "src": "/videos/bistro-hero-mobile.mp4",
+    "poster": "/images/hero-mobile.jpg",
+    "width": 1080,
+    "height": 1350
+  }
+}

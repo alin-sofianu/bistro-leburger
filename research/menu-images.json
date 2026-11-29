@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-spaghetti-bolognese.jpg",
+    "destination": "public/images/menu/16-spaghetti-bolognese.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Pasta-Amatriciana.jpg",
+    "destination": "public/images/menu/16-pasta-amatriciana.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Pasta-arrabiata.jpg",
+    "destination": "public/images/menu/16-pasta-arrabiata.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-penne-al-forno.jpg",
+    "destination": "public/images/menu/16-penne-al-forno.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Pasta-carbonara.jpg",
+    "destination": "public/images/menu/16-pasta-carbonara.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-spaghetti-fructe-mare.jpg",
+    "destination": "public/images/menu/16-spaghetti-fructe-mare.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-American-Burger.jpg",
+    "destination": "public/images/menu/16-american-burger.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-American-hot-burger.jpg",
+    "destination": "public/images/menu/16-american-hot-burger.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-American-Burger-XXL.jpg",
+    "destination": "public/images/menu/16-american-burger-xxl.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Texas-Burger.jpg",
+    "destination": "public/images/menu/16-texas-burger.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Ranch-Burger.jpg",
+    "destination": "public/images/menu/16-ranch-burger.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/burrito-de-vita.jpg",
+    "destination": "public/images/menu/burrito-de-vita.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/burrito-de-pui.jpg",
+    "destination": "public/images/menu/burrito-de-pui.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-diavola2.jpg",
+    "destination": "public/images/menu/16-pizza-diavola2.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-cotto-funghi.jpg",
+    "destination": "public/images/menu/16-pizza-cotto-funghi.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-quatro-stagioni.jpg",
+    "destination": "public/images/menu/16-pizza-quatro-stagioni.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-ai-formaggi2.jpg",
+    "destination": "public/images/menu/16-pizza-ai-formaggi2.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-al-tonno.jpg",
+    "destination": "public/images/menu/16-pizza-al-tonno.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-gustosa.jpg",
+    "destination": "public/images/menu/16-pizza-gustosa.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-crudo-rucola-pomodorini.jpg",
+    "destination": "public/images/menu/16-pizza-crudo-rucola-pomodorini.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-focaccia-simpla.jpg",
+    "destination": "public/images/menu/16-focaccia-simpla.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-focaccia-mozzarela.jpg",
+    "destination": "public/images/menu/16-focaccia-mozzarela.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-gyros-pizza.jpg",
+    "destination": "public/images/menu/16-gyros-pizza.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-pizza-pollo.jpg",
+    "destination": "public/images/menu/16-pizza-pollo.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-platou-mici.jpg",
+    "destination": "public/images/menu/16-platou-mici.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Platoul-gurmandului-2-pers.jpg",
+    "destination": "public/images/menu/16-platoul-gurmandului-2-pers.jpg"
+  },
+  {
+    "url": "https://www.bistroleburger.ro/wp-content/uploads/2020/12/16-Platoul-Gurmandului-4-pers.jpg",
+    "destination": "public/images/menu/16-platoul-gurmandului-4-pers.jpg"
+  }
+]

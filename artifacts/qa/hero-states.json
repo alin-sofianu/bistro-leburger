@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "offscreen pause",
+    "return-to-hero resume",
+    "manual pause persists",
+    "responsive video source switch",
+    "responsive pause persistence",
+    "runtime reduced-motion change",
+    "missing-video poster fallback",
+    "no comparison controls"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "mode": "production files, isolated browser routing",
+  "desktop": "1440×1000",
+  "mobile": "320px / 390px / 768px",
+  "products": 136,
+  "errors": [],
+  "broken": [],
+  "checks": [
+    "parallax",
+    "search",
+    "categories",
+    "nutrition",
+    "mobile navigation",
+    "phone links",
+    "map links",
+    "legal tables",
+    "reduced motion",
+    "horizontal overflow"
+  ],
+  "video": {
+    "desktop": {
+      "status": "passed",
+      "width": 1920,
+      "height": 1080,
+      "duration": 7,
+      "muted": true,
+      "loop": true,
+      "inline": true,
+      "src": "/videos/bistro-hero.mp4",
+      "decodedFrames": 17,
+      "checks": [
+        "autoplay",
+        "decoded frames",
+        "pause/resume",
+        "loop boundary"
+      ]
+    },
+    "mobile": {
+      "status": "passed",
+      "width": 1080,
+      "height": 1350,
+      "duration": 7,
+      "muted": true,
+      "loop": true,
+      "inline": true,
+      "src": "/videos/bistro-hero-mobile.mp4",
+      "decodedFrames": 17,
+      "checks": [
+        "autoplay",
+        "decoded frames",
+        "pause/resume",
+        "loop boundary"
+      ]
+    },
+    "reducedMotion": "passed",
+    "saveData": "passed"
+  },
+  "cinematicHeroComplete": true
+}

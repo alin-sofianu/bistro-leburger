@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scope": "Local video-player integration only, using a synthetic QA fixture injected into an isolated browser.",
+  "realHeroFilm": "Not generated. Paid video access has not been enabled.",
+  "publicAssetsChanged": false,
+  "checks": [
+    "desktop: muted inline autoplay, 1080p decoding, pause/resume, loop wrap, motion and data-saving changes",
+    "mobile: muted inline autoplay, 1080p decoding, pause/resume, loop wrap, motion and data-saving changes",
+    "reduced: poster fallback, no player control, no video download",
+    "saveData: poster fallback, no player control, no video download",
+    "unconfigured: poster fallback, no player control, no video download",
+    "missing file: restores poster, removes unusable control, no runtime error"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "note": "Pixel differences quantify continuity; frame inspection and browser playback also matter.",
+  "videos": [
+    {
+      "variant": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "duration": 7,
+      "frames": 168,
+      "bytes": 2313426,
+      "audioTracks": 0,
+      "fastStart": true,
+      "normalizedLoopBoundaryDifference": 0.00615,
+      "normalizedAdjacentFrameDifference": 0.00397
+    },
+    {
+      "variant": "mobile",
+      "width": 1080,
+      "height": 1350,
+      "duration": 7,
+      "frames": 168,
+      "bytes": 1958267,
+      "audioTracks": 0,
+      "fastStart": true,
+      "normalizedLoopBoundaryDifference": 0.00878,
+      "normalizedAdjacentFrameDifference": 0.00603
+    }
+  ]
+}

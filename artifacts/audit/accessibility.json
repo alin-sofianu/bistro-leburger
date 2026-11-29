@@ -1,0 +1,36 @@
+[
+  {
+    "route": "/",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "route": "/meniu/",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "route": "/contact/",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "route": "/proiect-fuziune-market-prod-market-impact/",
+    "violations": [],
+    "incomplete": [
+      "color-contrast",
+      "link-in-text-block"
+    ]
+  },
+  {
+    "route": "/politica-de-confidentialitate/",
+    "violations": [],
+    "incomplete": []
+  }
+]
