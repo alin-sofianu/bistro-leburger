@@ -2,7 +2,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 
 async function verifyHero(page) {
-  const filmExists = fs.existsSync('public/videos/bistro-hero.mp4');
+  const mobile = page.viewportSize().width <= 700;
+  const configured = JSON.parse(fs.readFileSync('src/data/hero-media.json', 'utf8'))[mobile ? 'mobile' : 'desktop'];
+  const filmExists = fs.existsSync('public' + configured.src);
   if (!filmExists) {
     assert.equal(await page.locator('.hero-video').count(), 0);
     assert.equal(await page.locator('.motion-toggle').count(), 0);
@@ -25,12 +27,13 @@ async function verifyHero(page) {
     width: video.videoWidth, height: video.videoHeight, duration: video.duration,
     muted: video.muted, loop: video.loop, inline: video.playsInline,
     src: new URL(video.currentSrc).pathname,
+    revision: new URL(video.currentSrc).searchParams.get('v'),
     decodedFrames: video.getVideoPlaybackQuality().totalVideoFrames,
   }));
-  const mobile = page.viewportSize().width <= 700;
-  assert.equal(metadata.width, mobile ? 1080 : 1920, 'The correct responsive video must be selected');
-  assert.equal(metadata.height, mobile ? 1350 : 1080, 'The correct responsive video dimensions are required');
-  assert.equal(metadata.src, mobile ? '/videos/bistro-hero-mobile.mp4' : '/videos/bistro-hero.mp4');
+  assert.equal(metadata.revision, configured.revision, 'The current video revision must be loaded');
+  assert.equal(metadata.width, configured.width, 'The configured video must be selected');
+  assert.equal(metadata.height, configured.height, 'The configured video dimensions are required');
+  assert.equal(metadata.src, configured.src);
   assert.ok(Number.isFinite(metadata.duration) && metadata.duration > 0, 'Film must have a finite positive duration');
   assert.ok(metadata.muted && metadata.loop && metadata.inline, 'Muted inline looping is required');
   assert.ok(metadata.decodedFrames > 0, 'Browser must decode real video frames');

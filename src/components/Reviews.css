@@ -1,0 +1,73 @@
+.google-reviews{background:#f6f5ed;border-top:1px solid #e2e5d9}
+.google-reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:48px;margin-bottom:42px}
+.google-reviews-heading .eyebrow{font-size:.75rem;margin-bottom:20px}
+.google-reviews-heading h2{font-size:clamp(2.3rem,3.8vw,3.7rem);line-height:1.16}
+.google-reviews-heading>p{max-width:320px;color:var(--muted);font-size:1rem;padding-bottom:4px}
+.google-reviews-grid{display:grid;grid-template-columns:300px repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.google-rating-card,.google-review-card{border:1px solid #d9ddcf;border-radius:12px;background:#fff;min-width:0}
+.google-rating-card{position:relative;overflow:hidden;padding:32px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 8px 26px #233e3208}
+.google-rating-card:before{content:'';position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#4285f4 0 25%,#ea4335 25% 50%,#fbbc05 50% 75%,#34a853 75%)}
+.google-wordmark{width:116px;height:38px;object-fit:contain;object-position:left center;margin-bottom:24px}
+.google-rating-caption{font-size:.75rem;font-weight:600;letter-spacing:.11em;color:var(--muted)}
+.google-rating-number{display:flex;align-items:baseline;gap:12px;font:400 5.2rem/1.2 'Alfa Slab One',Georgia,serif;letter-spacing:.012em;margin:6px 0 4px}
+.google-rating-number>span{font:400 1.125rem/1.4 'DM Sans',sans-serif;color:var(--muted)}
+.google-review-stars{display:inline-block;width:max-content;max-width:100%;background:linear-gradient(90deg,#986505 var(--star-fill),#d8ddcf var(--star-fill));background-clip:text;-webkit-background-clip:text;color:transparent;font:400 1.25rem/1.4 'DM Sans',sans-serif;letter-spacing:.12em;white-space:nowrap}
+.google-rating-count{font-size:1rem;margin-top:8px}
+.google-rating-count>strong{font-weight:700}
+.google-rating-business{display:flex;flex-direction:column;gap:4px;margin:24px 0 26px;font-size:.875rem}
+.google-rating-business>strong{font-weight:600}
+.google-rating-business>span{color:var(--muted)}
+.google-rating-card .google-reviews-button{width:100%;margin-top:auto;padding:13px 12px;min-height:48px;font-size:.875rem;background:#1967d2;border-color:#1967d2;color:#fff}
+.google-rating-card .google-reviews-button:hover{background:#174ea6;border-color:#174ea6}
+.google-review-card{display:flex;flex-direction:column;margin:0;padding:30px}
+.google-review-card:nth-child(3n + 2){transition-delay:.08s}
+.google-review-card:nth-child(3n){transition-delay:.16s}
+.google-review-card figcaption{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.google-review-avatar{flex-shrink:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#e9eddf;color:var(--forest);font-size:.875rem;font-weight:600;letter-spacing:.04em}
+.google-review-card:nth-child(3n) .google-review-avatar{background:#f2e5db;color:#8c4028}
+.google-review-card:nth-child(3n + 1) .google-review-avatar{background:#ebe7f2;color:#5e4676}
+.google-review-author{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px}
+.google-review-author>strong{font-size:.9375rem;line-height:1.4;font-weight:600;letter-spacing:.015em;overflow-wrap:anywhere}
+.google-review-author>span{font-size:.8125rem;line-height:1.4;color:var(--muted)}
+.google-review-card figcaption>img{flex-shrink:0;width:24px;height:24px}
+.google-review-card blockquote{margin:24px 0 32px;font:500 clamp(1.125rem,1.5vw,1.35rem)/1.7 'DM Sans',sans-serif;letter-spacing:0;color:var(--forest);flex:1}
+.google-review-excerpt{display:block;border-top:1px solid #e3e6dc;padding-top:18px;font-size:.8125rem;line-height:1.6;color:var(--muted)}
+.google-reviews-footer{display:flex;justify-content:space-between;align-items:center;gap:28px;margin-top:28px}
+.google-reviews-footer>p{color:var(--muted);font-size:.875rem;max-width:430px}
+.google-reviews-footer .underlined-link{font-size:.875rem;line-height:1.6;min-height:44px}
+@media(max-width:1100px){
+  .google-reviews-grid{grid-template-columns:260px repeat(2,minmax(0,1fr));gap:18px}
+  .google-rating-card,.google-review-card{padding:24px}
+  .google-reviews-heading{gap:28px}
+  .google-reviews-heading>p{max-width:280px}
+}
+@media(max-width:900px){
+  .google-reviews-heading{display:block}
+  .google-reviews-heading>p{max-width:520px;margin-top:24px}
+  .google-reviews-grid{grid-template-columns:1fr 1fr;gap:20px}
+  .google-review-card:last-child{grid-column:1 / -1}
+  .google-rating-card{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;align-items:start;padding:30px}
+  .google-wordmark{grid-column:1;grid-row:1;margin-bottom:18px}
+  .google-rating-caption{grid-column:1;grid-row:2}
+  .google-rating-number{grid-column:1;grid-row:3}
+  .google-rating-card>.google-review-stars{grid-column:1;grid-row:4}
+  .google-rating-count{grid-column:1;grid-row:5}
+  .google-rating-business{grid-column:2;grid-row:2 / span 2;align-self:center;margin:0}
+  .google-rating-card .google-reviews-button{grid-column:2;grid-row:4 / span 2;align-self:end;margin:0}
+  .google-reviews-footer{align-items:flex-start;flex-direction:column;gap:14px}
+}
+@media(max-width:600px){
+  .google-reviews-heading{margin-bottom:30px}
+  .google-reviews-heading .eyebrow{font-size:.75rem;letter-spacing:.1em;line-height:1.6;margin-bottom:16px}
+  .google-reviews-heading h2{font-size:clamp(1.9rem,7.5vw,2.8rem)}
+  .google-reviews-heading>p{margin-top:20px}
+  .google-reviews-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .google-rating-card{display:flex;grid-column:auto;align-items:center;text-align:center;padding:30px 24px}
+  .google-wordmark{margin-bottom:20px}
+  .google-rating-number{font-size:5rem}
+  .google-rating-business{align-self:auto;margin:22px 0}
+  .google-rating-card .google-reviews-button{align-self:auto;margin:0;max-width:300px}
+  .google-review-card{padding:24px}
+  .google-review-card blockquote{font-size:1.125rem;margin-top:20px;margin-bottom:26px}
+  .google-reviews-footer{margin-top:24px}
+}

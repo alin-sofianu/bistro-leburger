@@ -2,11 +2,14 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
+const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const ffmpeg = process.env.FFMPEG_PATH || require(path.join(root, '.cache/media-tools/node_modules/ffmpeg-static'));
 const ffprobe = process.env.FFPROBE_PATH || require(path.join(root, '.cache/media-tools/node_modules/ffprobe-static')).path;
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'src/data/hero-media.json'), 'utf8'));
 const output = path.join(root, 'artifacts/qa');
+const mediaReport = JSON.parse(fs.readFileSync(path.join(root, 'research/video-final.json'), 'utf8'));
+const originalFile = mediaReport.mode === 'original-file';
 
 function fastStart(file) {
   const data = fs.readFileSync(file);
@@ -37,8 +40,13 @@ for (const [variant, asset] of Object.entries(manifest)) {
   assert.equal(stream.height, asset.height);
   assert.equal(stream.codec_name, 'h264');
   assert.equal(stream.pix_fmt, 'yuv420p');
-  assert.ok(!info.streams.some(item => item.codec_type === 'audio'), 'Decorative background should not contain audio');
-  assert.ok(fastStart(file), 'MP4 must be optimized for streaming');
+  const audioTracks = info.streams.filter(item => item.codec_type === 'audio').length;
+  if (originalFile) {
+    assert.equal(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'), mediaReport.sourceSha256, 'The owner-selected original file must remain unchanged');
+  } else {
+    assert.equal(audioTracks, 0, 'Encoded decorative backgrounds should not contain audio');
+    assert.ok(fastStart(file), 'Encoded MP4 must be optimized for streaming');
+  }
   const filter = `select=eq(n\\,0)+eq(n\\,${count - 2})+eq(n\\,${count - 1}),scale=96:54`;
   const pixels = execFileSync(ffmpeg, ['-v', 'error', '-i', file, '-vf', filter, '-fps_mode', 'vfr', '-pix_fmt', 'rgb24', '-f', 'rawvideo', 'pipe:1'], { windowsHide: true, maxBuffer: 1024 * 1024 });
   const frameBytes = 96 * 54 * 3;
@@ -48,10 +56,10 @@ for (const [variant, asset] of Object.entries(manifest)) {
   const last = pixels.subarray(frameBytes * 2);
   const seam = pixelDifference(last, first);
   const adjacent = pixelDifference(previous, last);
-  assert.ok(seam < .025, 'Loop boundary has an excessive visual jump');
-  results.push({ variant, width: stream.width, height: stream.height, duration: Number(stream.duration), frames: count, bytes: fs.statSync(file).size, audioTracks: 0, fastStart: true, normalizedLoopBoundaryDifference: seam, normalizedAdjacentFrameDifference: adjacent });
+  if (!originalFile) assert.ok(seam < .025, 'Edited loop boundary has an excessive visual jump');
+  results.push({ variant, src: asset.src, width: stream.width, height: stream.height, duration: Number(info.format.duration || stream.duration), frames: count, bytes: fs.statSync(file).size, originalFile, audioTracks, fastStart: fastStart(file), normalizedLoopBoundaryDifference: seam, normalizedAdjacentFrameDifference: adjacent });
 }
 fs.mkdirSync(output, { recursive: true });
-const report = { passed: true, note: 'Pixel differences quantify continuity; frame inspection and browser playback also matter.', videos: results };
+const report = { passed: true, note: originalFile ? 'The complete original file is served byte-for-byte as requested; native loop continuity and audio tracks are retained. Muted playback is checked in the browser.' : 'Pixel differences quantify continuity; frame inspection and browser playback also matter.', videos: results };
 fs.writeFileSync(path.join(output, 'final-media.json'), JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));

@@ -1,0 +1,50 @@
+{
+  "checkedOn": "2026-11-29",
+  "ratingSnapshot": {
+    "rating": 4.4,
+    "count": 745,
+    "source": "Owner-supplied Google Maps snapshot; retained as supplied."
+  },
+  "reviews": [
+    {
+      "name": "Andrei Nicolae Ceaușu",
+      "rating": 5,
+      "language": "en",
+      "excerpt": "Great! Tasty food, decent prices, private location, loved it!",
+      "source": "Owner-supplied Google Maps review."
+    },
+    {
+      "name": "Husk",
+      "rating": 5,
+      "language": "en",
+      "excerpt": "The food was well prepared and I really enjoyed the meal.",
+      "source": "Owner-supplied Google Maps review."
+    },
+    {
+      "name": "Cristina Beligan",
+      "rating": 5,
+      "language": "ro",
+      "excerpt": "Totul la superlativ de la bucatarie pana la servire!",
+      "sourceUrl": "https://restaurantguru.com/Bistro-Le-Club-Ramnicu-Valcea/reviews?bylang=1",
+      "sourceReviewId": "1_20490501",
+      "attributionEvidence": "Public review card explicitly says on Google and has data-score=5. Original spelling preserved."
+    },
+    {
+      "name": "Cosmina Matei",
+      "rating": 5,
+      "language": "ro",
+      "excerpt": "O atmosfera atat de primitoare, mancare buna, staff foarte zambitor",
+      "sourceUrl": "https://restaurantguru.com/Bistro-Le-Club-Ramnicu-Valcea/reviews?bylang=1",
+      "sourceReviewId": "1_18729465",
+      "attributionEvidence": "Public review card explicitly says on Google and has data-score=5. Contiguous excerpt; original spelling preserved."
+    },
+    {
+      "name": "Sacuianu Liviu",
+      "rating": 5,
+      "language": "ro",
+      "excerpt": "Recomand American burger XXL și pastele Rigatoni cu pesto, crema de brânză și bacon. Porții mari, gustoase și servire rapidă.",
+      "sourceUrl": "https://bookingham.ro/ramnicu-valcea/restaurante/bistro-le-burger/1859",
+      "attributionEvidence": "The reviews section contains one review, identifies its source as Google with title=1 recenzii din Google, and displays title=5 stele beside this author."
+    }
+  ]
+}

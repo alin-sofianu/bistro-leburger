@@ -1,30 +1,34 @@
 {
   "passed": true,
-  "note": "Pixel differences quantify continuity; frame inspection and browser playback also matter.",
+  "note": "The complete original file is served byte-for-byte as requested; native loop continuity and audio tracks are retained. Muted playback is checked in the browser.",
   "videos": [
     {
       "variant": "desktop",
-      "width": 1920,
-      "height": 1080,
-      "duration": 7,
-      "frames": 168,
-      "bytes": 2313426,
-      "audioTracks": 0,
+      "src": "/videos/1.mp4",
+      "width": 1280,
+      "height": 720,
+      "duration": 7.856667,
+      "frames": 187,
+      "bytes": 2887011,
+      "originalFile": true,
+      "audioTracks": 1,
       "fastStart": true,
-      "normalizedLoopBoundaryDifference": 0.00615,
-      "normalizedAdjacentFrameDifference": 0.00397
+      "normalizedLoopBoundaryDifference": 0.09185,
+      "normalizedAdjacentFrameDifference": 0.00245
     },
     {
       "variant": "mobile",
-      "width": 1080,
-      "height": 1350,
-      "duration": 7,
-      "frames": 168,
-      "bytes": 1958267,
-      "audioTracks": 0,
+      "src": "/videos/1.mp4",
+      "width": 1280,
+      "height": 720,
+      "duration": 7.856667,
+      "frames": 187,
+      "bytes": 2887011,
+      "originalFile": true,
+      "audioTracks": 1,
       "fastStart": true,
-      "normalizedLoopBoundaryDifference": 0.00878,
-      "normalizedAdjacentFrameDifference": 0.00603
+      "normalizedLoopBoundaryDifference": 0.09185,
+      "normalizedAdjacentFrameDifference": 0.00245
     }
   ]
 }

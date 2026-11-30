@@ -10,10 +10,7 @@ for (const file of fs.readdirSync('dist/assets').filter(name => name.endsWith('.
   const code = fs.readFileSync('dist/assets/' + file, 'utf8');
   assert.ok(!code.includes('Hero video preview') && !code.includes('video-candidates/manifest.json'), 'Temporary comparison controls must not ship');
 }
-if (fs.existsSync('public/videos/bistro-hero.mp4')) {
-  assert.ok(fs.existsSync('dist/videos/bistro-hero.mp4'), 'Generated hero film must be included in the build');
-  assert.ok(fs.statSync('dist/videos/bistro-hero.mp4').size > 0, 'Hero film must not be empty');
-}
+assert.ok(fs.readFileSync('dist' + media.desktop.src).equals(fs.readFileSync('public' + media.desktop.src)), 'The hero video must be copied into the build without changes');
 const files = [...app.matchAll(/(?:src|srcSet)="(\/[^"?]+)"/g)].map(m => m[1]);
 files.push(...menu.flatMap(c => c.items).filter(i => i.image).map(i => i.localImage));
 for (const file of files) assert.ok(fs.existsSync('dist' + file), `Missing asset ${file}`);

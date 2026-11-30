@@ -28,7 +28,7 @@ function BurgerMark() {
 }
 
 function Brand({ footer = false }) {
-  return <a className={`brand ${footer ? 'brand-footer' : ''}`} href="/" aria-label="Bistro Le Burger — acasă"><BurgerMark/><span><span className="brand-small">BISTRO</span><span className="brand-name">le burger<span className="brand-dot">.</span></span></span></a>
+  return <a className={`brand ${footer ? 'brand-footer' : ''}`} href="/" aria-label="Bistro Le Burger — acasă"><BurgerMark/><span><span className="brand-small">BISTRO</span><span className="brand-name">Le Burger<span className="brand-dot">.</span></span></span></a>
 }
 
 function Header({ current }) {
@@ -146,7 +146,7 @@ function TasteStrip() {
 }
 
 function About() {
-  return <section id="bistro" className="about section-pad container"><div className="about-copy" data-reveal><span className="eyebrow">MAI MULT DECÂT UN BURGER</span><h2>La noi, masa bună<br/>vine cu <em>voie bună.</em></h2><p>Sunt zile de burger, zile de pizza și zile în care vrei să descoperi ceva nou. La Bistro Le Burger, toate își găsesc locul la aceeași masă.</p><p>Ne găsești pe Bulevardul Dem Rădulescu, într-un loc pentru prânzuri tihnite, seri cu prietenii și povești care mai cer o porție.</p><a className="underlined-link" href="/contact/">Fă-ne o vizită <Icon name="pin" size={18}/></a><div className="about-signature">Cu poftă, <span>Le Burger</span></div></div><div className="about-visual" data-parallax data-reveal><div className="about-photo"><img src="/images/interior.jpg" alt="Focul din șemineul Bistro Le Burger" loading="lazy" width="900" height="1100" data-depth="0.1"/></div><span className="photo-note">LOCUL NOSTRU. MOMENTELE TALE.</span><div className="about-stamp"><span>ne vedem</span><em>la bistro.</em><span>RÂMNICU VÂLCEA</span></div></div></section>
+  return <section id="bistro" className="about section-pad container"><div className="about-copy" data-reveal><span className="eyebrow">MAI MULT DECÂT UN BURGER</span><h2>La noi, masa bună<br/>vine cu <em>voie bună.</em></h2><p>Sunt zile de burger, zile de pizza și zile în care vrei să descoperi ceva nou. La Bistro Le Burger, toate își găsesc locul la aceeași masă.</p><p>Ne găsești pe Bulevardul Dem Rădulescu, într-un loc pentru prânzuri tihnite, seri cu prietenii și povești care mai cer o porție.</p><a className="underlined-link" href="/contact/">Fă-ne o vizită <Icon name="pin" size={18}/></a><div className="about-signature">Cu poftă, <span>Le Burger</span></div></div><div className="about-visual" data-parallax data-reveal><div className="about-photo"><img src="/images/interior.jpg" alt="Focul din șemineul Bistro Le Burger" loading="lazy" width="900" height="1100" data-depth="0.1"/></div><span className="photo-note">LOCUL NOSTRU. MOMENTELE TALE.</span><div className="about-stamp"><span>Ne vedem</span><em>la bistro.</em><span>RÂMNICU VÂLCEA</span></div></div></section>
 }
 
 const featured = [
@@ -176,7 +176,7 @@ function Visit({ contact = false }) {
 }
 
 function Footer() {
-  return <footer className="footer"><div className="container"><div className="footer-top"><Brand footer/><p>Mâncare bună.<br/>Oameni dragi. <em>Le Burger.</em></p><a href="tel:+40725205132" className="footer-call">Hai să ne auzim.<span>{PHONE}</span></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Bistro Le Burger</span><div><a href="/meniu/">Meniu</a><a href="/contact/">Contact</a><a href="/politica-de-confidentialitate/">Confidențialitate</a><a href="/proiect-fuziune-market-prod-market-impact/">Proiect fuziune</a></div><span>CU POFTĂ, DIN RÂMNICU VÂLCEA.</span></div></div></footer>
+  return <footer className="footer"><div className="container"><div className="footer-top"><Brand footer/><p>Mâncare bună.<br/>Oameni dragi. <em>LeBurger.</em></p><a href="tel:+40725205132" className="footer-call">Hai să ne auzim.<span>{PHONE}</span></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Bistro Le Burger</span><div><a href="/meniu/">Meniu</a><a href="/contact/">Contact</a><a href="/politica-de-confidentialitate/">Confidențialitate</a><a href="/proiect-fuziune-market-prod-market-impact/">Proiect fuziune</a></div><span>CU POFTĂ, DIN RÂMNICU VÂLCEA.</span></div></div></footer>
 }
 
 function NutritionContent({ nutrition }) {

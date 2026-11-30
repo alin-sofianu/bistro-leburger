@@ -6,7 +6,7 @@
     "og": "public/og-image.jpg"
   },
   "film": {
-    "status": "Completed. The owner selected Clip 4 (1.mp4); finished responsive files are installed in the homepage.",
+    "status": "Owner selected public/videos/1.mp4 for direct playback on desktop and mobile.",
     "candidateManifest": "research/video-candidates/manifest.json",
     "provider": "Owner-provided footage generated externally; the generation model is not recorded.",
     "constraints": [
@@ -16,20 +16,20 @@
       "Use the highest-quality available video model",
       "Inspect and regenerate flawed results"
     ],
-    "target": "public/videos/bistro-hero.mp4",
-    "minimumResolution": "1920x1080",
+    "target": "public/videos/1.mp4",
+    "minimumResolution": "1280x720",
     "aspectRatio": "16:9",
-    "durationSeconds": 7,
+    "durationSeconds": 7.856667,
     "prompt": "Premium cinematic food commercial for Bistro Le Burger. Match the approved burger poster: one coherent gourmet burger on right half on dark ceramic plate, walnut tabletop, warm raking sidelight and very dark forest-green shadows. Camera almost locked with a subtle slow lateral orbit. Gentle natural rising steam and a warm reflection travelling across toasted brioche. Left 45 percent stays dark and clear for website type. Keep all ingredients physically stable. No hands, no assembly, no morphing, no sudden camera movement, no text or graphics, no sound. Start and end on matching composition and lighting for a seamless 8-second loop. Render with the highest-quality available model at native 1080p or higher, upscale only if useful. Inspect bun, patty and cheese geometry and regenerate artifacts.",
-    "integration": "Responsive assets from src/data/hero-media.json. Matching posters, muted inline looping, manual pause, offscreen/background pause and error fallback. Reduced-motion and Save-Data avoid video downloads.",
+    "integration": "Both layouts use /videos/1.mp4 with a content revision. Matching posters are extracted from the same original; video file bytes remain unchanged.",
     "verification": "artifacts/qa/result.json checks actual desktop/mobile playback and parallax; hero-states.json checks player states; final-media.json checks encoded files and loop seam. Accessibility and local performance reports are under artifacts/audit/.",
-    "source": "research/video-candidates/1.mp4",
+    "source": "public/videos/1.mp4",
     "selectedClip": "clip-4",
     "deliveryManifest": "research/video-final.json",
     "sourceResolution": "1280x720",
-    "upscale": "Lanczos resampling; not native 1080p or AI restoration.",
-    "mobileTarget": "public/videos/bistro-hero-mobile.mp4",
-    "mobileResolution": "1080x1350",
+    "upscale": "None. The original file is served directly as requested.",
+    "mobileTarget": "public/videos/1.mp4",
+    "mobileResolution": "1280x720",
     "initialAvailabilityCheck": {
       "checkedAt": "2026-11-29T10:54:47.586Z",
       "authenticated": true,
@@ -37,17 +37,27 @@
       "availableVideoModels": [],
       "blocker": "paid_plan_required"
     },
-    "loop": "Camera-aligned cyclic crossfade, with adjacent frames at the wrap boundary; see research/video-final.json."
+    "loop": "Native HTML video loop of the complete original clip. No video editing or re-encoding."
   },
   "originalPhotography": "Restaurant food and interior photographs recovered from the owner's original bistroleburger.ro website.",
   "hoursSource": "https://www.bistroleburger.ro/contact/ — daily 09:30–23:00. Owner-provided Maps snapshot says midnight; confirm before publishing.",
   "menuSource": "https://www.bistroleburger.ro/meniu/ — 136 products, 18 categories. Missing prices omitted.",
-  "reviewsSource": "Verbatim excerpts from owner-supplied Google Maps reviews. Rating snapshot 4.4 / 745 reviews.",
+  "reviewsSource": "Verbatim owner-supplied Google Maps excerpts plus publicly Google-attributed reviews. Author, rating, source and attribution notes are recorded in research/reviews-sources.json. Rating snapshot retained at 4.4 / 745 reviews.",
   "originalPosterBrief": {
     "mode": "Built-in image_gen",
     "file": "research/hero-original.png",
     "original": "research/hero-original.png",
     "prompt": "Ultra-realistic premium food cinematography still, horizontal 16:9. A single gourmet beef burger with sesame brioche, grilled beef, cheddar, lettuce, tomato and pickled onion on dark charcoal ceramic plate and walnut tabletop. Burger on RIGHT half. Warm golden raking sidelight, subtle steam, near-black forest green backdrop. Left 45 percent uncluttered shadow for ivory typography. Low eye-level macro lens, shallow depth of field, fine organic grain, no text, no watermark, coherent ingredient geometry.",
     "status": "Archived initial image; replaced by frames from the selected film."
-  }
+  },
+  "googleBrandAssets": [
+    {
+      "file": "public/images/google-wordmark.svg",
+      "source": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg"
+    },
+    {
+      "file": "public/images/google-g.png",
+      "source": "https://www.gstatic.com/images/branding/product/1x/googleg_48dp.png"
+    }
+  ]
 }

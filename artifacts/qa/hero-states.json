@@ -4,7 +4,7 @@
     "offscreen pause",
     "return-to-hero resume",
     "manual pause persists",
-    "responsive video source switch",
+    "original video on desktop and mobile",
     "responsive pause persistence",
     "runtime reduced-motion change",
     "missing-video poster fallback",

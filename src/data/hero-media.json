@@ -1,14 +1,16 @@
 {
   "desktop": {
-    "src": "/videos/bistro-hero.mp4",
-    "poster": "/images/hero-poster.jpg",
-    "width": 1920,
-    "height": 1080
+    "src": "/videos/1.mp4",
+    "width": 1280,
+    "height": 720,
+    "revision": "df634ed9e300",
+    "poster": "/images/hero-poster.jpg"
   },
   "mobile": {
-    "src": "/videos/bistro-hero-mobile.mp4",
-    "poster": "/images/hero-mobile.jpg",
-    "width": 1080,
-    "height": 1350
+    "src": "/videos/1.mp4",
+    "width": 1280,
+    "height": 720,
+    "revision": "df634ed9e300",
+    "poster": "/images/hero-mobile.jpg"
   }
 }

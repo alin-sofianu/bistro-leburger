@@ -1,40 +1,31 @@
 {
-  "selectedClip": "clip-4",
-  "source": "research/video-candidates/1.mp4",
+  "mode": "original-file",
+  "source": "public/videos/1.mp4",
   "sourceSha256": "df634ed9e30017828debaa26046d16c7d8da6237f199e97cc69bf7472eddf912",
-  "sourceWidth": 1280,
-  "sourceHeight": 720,
-  "sourceFrameRate": 24,
-  "upscale": "Lanczos resampling from the selected 720p source; not native 1080p or AI restoration.",
+  "processing": "Video served directly. No trimming, stabilization, blending, upscaling or re-encoding.",
   "loop": {
-    "method": "Align camera drift to the opening frame before blending the tail into the opening; rotate the loop so its boundary follows adjacent source frames.",
-    "stabilization": "VidStab virtual tripod, bicubic sampling, no additional zoom",
-    "overlapFrames": 19,
-    "overlapSeconds": 0.7916666666666666,
-    "outputDurationSeconds": 7
+    "method": "Native HTML video loop of the complete original clip",
+    "outputDurationSeconds": 7.856667
   },
-  "audio": "Removed",
-  "codec": "H.264 High / yuv420p / fast-start MP4",
-  "mobileFocus": 0.6,
   "desktop": {
-    "src": "/videos/bistro-hero.mp4",
+    "src": "/videos/1.mp4",
+    "width": 1280,
+    "height": 720,
+    "revision": "df634ed9e300",
     "poster": "/images/hero-poster.jpg",
-    "width": 1920,
-    "height": 1080,
-    "duration": 7,
-    "bytes": 2313426,
-    "sha256": "84e56f73e2f32ea68421e951572bab6a28435d562e5a73cde2ff337b80152cf0",
-    "frameRate": "24/1"
+    "duration": 7.856667,
+    "bytes": 2887011,
+    "sha256": "df634ed9e30017828debaa26046d16c7d8da6237f199e97cc69bf7472eddf912"
   },
   "mobile": {
-    "src": "/videos/bistro-hero-mobile.mp4",
+    "src": "/videos/1.mp4",
+    "width": 1280,
+    "height": 720,
+    "revision": "df634ed9e300",
     "poster": "/images/hero-mobile.jpg",
-    "width": 1080,
-    "height": 1350,
-    "duration": 7,
-    "bytes": 1958267,
-    "sha256": "9cbeaa0b266bf130ee17f7ddaa6d14b691d2a4545f08afc3bfa1f5d57aefa05e",
-    "frameRate": "24/1"
+    "duration": 7.856667,
+    "bytes": 2887011,
+    "sha256": "df634ed9e30017828debaa26046d16c7d8da6237f199e97cc69bf7472eddf912"
   },
   "og": {
     "src": "/og-image.jpg",
