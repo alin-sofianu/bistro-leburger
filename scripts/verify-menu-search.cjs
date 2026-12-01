@@ -49,16 +49,20 @@ const { chromium, webkit, devices } = require(process.env.PLAYWRIGHT_MODULE || '
 
       await page.evaluate(() => window.scrollTo({ top: 1800, behavior: 'instant' }));
       await burger.click();
-      await page.waitForFunction(() => {
-        const controls = document.querySelector('.menu-tools');
-        return Math.abs(controls.getBoundingClientRect().top + Number.parseFloat(getComputedStyle(controls).borderTopWidth)) < 2;
-      });
+      if (profile.options.hasTouch) {
+        await page.waitForFunction(() => {
+          const controls = document.querySelector('.menu-tools');
+          return Math.abs(controls.getBoundingClientRect().top + Number.parseFloat(getComputedStyle(controls).borderTopWidth)) < 2;
+        });
+      }
       await page.evaluate(() => window.scrollTo({ top: 1000, behavior: 'instant' }));
       await burger.click();
-      await page.waitForFunction(() => {
-        const controls = document.querySelector('.menu-tools');
-        return Math.abs(controls.getBoundingClientRect().top + Number.parseFloat(getComputedStyle(controls).borderTopWidth)) < 2;
-      });
+      if (profile.options.hasTouch) {
+        await page.waitForFunction(() => {
+          const controls = document.querySelector('.menu-tools');
+          return Math.abs(controls.getBoundingClientRect().top + Number.parseFloat(getComputedStyle(controls).borderTopWidth)) < 2;
+        });
+      }
       await search.fill('zzzz-no-dish');
       assert.equal(await all.getAttribute('aria-pressed'), 'true');
       assert.equal(await page.locator('.menu-item').count(), 0);

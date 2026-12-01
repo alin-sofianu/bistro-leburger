@@ -10,8 +10,12 @@ const menu = menuData.map(group => ({
 
 function scrollToMenuControls(element) {
   if (!element) return
-  const border = Number.parseFloat(getComputedStyle(element).borderTopWidth)
   const section = element.closest('.full-menu')
+  if (!matchMedia('(max-width: 700px), (max-width: 1000px) and (max-height: 500px) and (pointer: coarse)').matches) {
+    section?.style.removeProperty('min-height')
+    return
+  }
+  const border = Number.parseFloat(getComputedStyle(element).borderTopWidth)
   const page = element.closest('.menu-page')
   const footer = page?.querySelector('.footer')
   if (section && footer) {
