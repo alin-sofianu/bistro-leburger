@@ -1,0 +1,1194 @@
+{
+  "passed": true,
+  "combinations": 18,
+  "results": [
+    {
+      "name": "chromium-320",
+      "route": "/",
+      "width": 320,
+      "scrollWidth": 320,
+      "headingSizes": [
+        {
+          "text": "Poftă deceva bun.",
+          "size": 48,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "La noi, masa bunăvine cu voie bună.",
+          "size": 32,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "Greu de ales.Ușor de savurat.",
+          "size": 32,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "O masă bună.Și încă o poveste.",
+          "size": 32,
+          "width": 280,
+          "overflow": false
+        },
+        {
+          "text": "Părerile voastre.Pe Google.",
+          "size": 32,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 32,
+          "width": 296,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-320",
+      "route": "/meniu/",
+      "width": 320,
+      "scrollWidth": 320,
+      "headingSizes": [
+        {
+          "text": "Urmează-ți pofta.",
+          "size": 40,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "Ciorbe",
+          "size": 24,
+          "width": 85,
+          "overflow": false
+        },
+        {
+          "text": "Supe",
+          "size": 24,
+          "width": 64,
+          "overflow": false
+        },
+        {
+          "text": "Pasta",
+          "size": 24,
+          "width": 71,
+          "overflow": false
+        },
+        {
+          "text": "Salatele casei",
+          "size": 24,
+          "width": 176,
+          "overflow": false
+        },
+        {
+          "text": "Burger",
+          "size": 24,
+          "width": 92,
+          "overflow": false
+        },
+        {
+          "text": "Specialities Burger",
+          "size": 24,
+          "width": 248,
+          "overflow": false
+        },
+        {
+          "text": "Burittos",
+          "size": 24,
+          "width": 108,
+          "overflow": false
+        },
+        {
+          "text": "Buckets",
+          "size": 24,
+          "width": 104,
+          "overflow": false
+        },
+        {
+          "text": "Crispy",
+          "size": 24,
+          "width": 83,
+          "overflow": false
+        },
+        {
+          "text": "Pizza",
+          "size": 24,
+          "width": 69,
+          "overflow": false
+        },
+        {
+          "text": "Asia Touch",
+          "size": 24,
+          "width": 144,
+          "overflow": false
+        },
+        {
+          "text": "De prin lume Adunate",
+          "size": 24,
+          "width": 287,
+          "overflow": false
+        },
+        {
+          "text": "Platouri",
+          "size": 24,
+          "width": 107,
+          "overflow": false
+        },
+        {
+          "text": "Preparate din carne",
+          "size": 24,
+          "width": 260,
+          "overflow": false
+        },
+        {
+          "text": "Pește și fructe de mare",
+          "size": 24,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "Garnituri",
+          "size": 24,
+          "width": 122,
+          "overflow": false
+        },
+        {
+          "text": "Sosuri",
+          "size": 24,
+          "width": 83,
+          "overflow": false
+        },
+        {
+          "text": "Desert",
+          "size": 24,
+          "width": 85,
+          "overflow": false
+        },
+        {
+          "text": "De aici, ne auzim la telefon.",
+          "size": 22,
+          "width": 236,
+          "overflow": false
+        },
+        {
+          "text": "Detalii despre preparat",
+          "size": 18.88,
+          "width": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-320",
+      "route": "/contact/",
+      "width": 320,
+      "scrollWidth": 320,
+      "headingSizes": [
+        {
+          "text": "Hai să ne vedem.",
+          "size": 40,
+          "width": 296,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 32,
+          "width": 296,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-390",
+      "route": "/",
+      "width": 390,
+      "scrollWidth": 390,
+      "headingSizes": [
+        {
+          "text": "Poftă deceva bun.",
+          "size": 49.8,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "La noi, masa bunăvine cu voie bună.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Greu de ales.Ușor de savurat.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "O masă bună.Și încă o poveste.",
+          "size": 32,
+          "width": 299,
+          "overflow": false
+        },
+        {
+          "text": "Părerile voastre.Pe Google.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-390",
+      "route": "/meniu/",
+      "width": 390,
+      "scrollWidth": 390,
+      "headingSizes": [
+        {
+          "text": "Urmează-ți pofta.",
+          "size": 40,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Ciorbe",
+          "size": 24.835,
+          "width": 88,
+          "overflow": false
+        },
+        {
+          "text": "Supe",
+          "size": 24.835,
+          "width": 66,
+          "overflow": false
+        },
+        {
+          "text": "Pasta",
+          "size": 24.835,
+          "width": 74,
+          "overflow": false
+        },
+        {
+          "text": "Salatele casei",
+          "size": 24.835,
+          "width": 182,
+          "overflow": false
+        },
+        {
+          "text": "Burger",
+          "size": 24.835,
+          "width": 95,
+          "overflow": false
+        },
+        {
+          "text": "Specialities Burger",
+          "size": 24.835,
+          "width": 257,
+          "overflow": false
+        },
+        {
+          "text": "Burittos",
+          "size": 24.835,
+          "width": 111,
+          "overflow": false
+        },
+        {
+          "text": "Buckets",
+          "size": 24.835,
+          "width": 108,
+          "overflow": false
+        },
+        {
+          "text": "Crispy",
+          "size": 24.835,
+          "width": 86,
+          "overflow": false
+        },
+        {
+          "text": "Pizza",
+          "size": 24.835,
+          "width": 72,
+          "overflow": false
+        },
+        {
+          "text": "Asia Touch",
+          "size": 24.835,
+          "width": 149,
+          "overflow": false
+        },
+        {
+          "text": "De prin lume Adunate",
+          "size": 24.835,
+          "width": 297,
+          "overflow": false
+        },
+        {
+          "text": "Platouri",
+          "size": 24.835,
+          "width": 110,
+          "overflow": false
+        },
+        {
+          "text": "Preparate din carne",
+          "size": 24.835,
+          "width": 269,
+          "overflow": false
+        },
+        {
+          "text": "Pește și fructe de mare",
+          "size": 24.835,
+          "width": 309,
+          "overflow": false
+        },
+        {
+          "text": "Garnituri",
+          "size": 24.835,
+          "width": 126,
+          "overflow": false
+        },
+        {
+          "text": "Sosuri",
+          "size": 24.835,
+          "width": 86,
+          "overflow": false
+        },
+        {
+          "text": "Desert",
+          "size": 24.835,
+          "width": 88,
+          "overflow": false
+        },
+        {
+          "text": "De aici, ne auzim la telefon.",
+          "size": 22,
+          "width": 302,
+          "overflow": false
+        },
+        {
+          "text": "Detalii despre preparat",
+          "size": 19.51,
+          "width": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-390",
+      "route": "/contact/",
+      "width": 390,
+      "scrollWidth": 390,
+      "headingSizes": [
+        {
+          "text": "Hai să ne vedem.",
+          "size": 40,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-768",
+      "route": "/",
+      "width": 768,
+      "scrollWidth": 768,
+      "headingSizes": [
+        {
+          "text": "Poftă deceva bun.",
+          "size": 72.48,
+          "width": 728,
+          "overflow": false
+        },
+        {
+          "text": "La noi, masa bunăvine cu voie bună.",
+          "size": 32.9258,
+          "width": 339,
+          "overflow": false
+        },
+        {
+          "text": "Greu de ales.Ușor de savurat.",
+          "size": 39.648,
+          "width": 348,
+          "overflow": false
+        },
+        {
+          "text": "O masă bună.Și încă o poveste.",
+          "size": 43.04,
+          "width": 402,
+          "overflow": false
+        },
+        {
+          "text": "Părerile voastre.Pe Google.",
+          "size": 39.648,
+          "width": 728,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 33.2898,
+          "width": 346,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-768",
+      "route": "/meniu/",
+      "width": 768,
+      "scrollWidth": 768,
+      "headingSizes": [
+        {
+          "text": "Urmează-ți pofta.",
+          "size": 50.08,
+          "width": 414,
+          "overflow": false
+        },
+        {
+          "text": "Ciorbe",
+          "size": 31.072,
+          "width": 110,
+          "overflow": false
+        },
+        {
+          "text": "Supe",
+          "size": 31.072,
+          "width": 83,
+          "overflow": false
+        },
+        {
+          "text": "Pasta",
+          "size": 31.072,
+          "width": 93,
+          "overflow": false
+        },
+        {
+          "text": "Salatele casei",
+          "size": 31.072,
+          "width": 228,
+          "overflow": false
+        },
+        {
+          "text": "Burger",
+          "size": 31.072,
+          "width": 119,
+          "overflow": false
+        },
+        {
+          "text": "Specialities Burger",
+          "size": 31.072,
+          "width": 321,
+          "overflow": false
+        },
+        {
+          "text": "Burittos",
+          "size": 31.072,
+          "width": 139,
+          "overflow": false
+        },
+        {
+          "text": "Buckets",
+          "size": 31.072,
+          "width": 135,
+          "overflow": false
+        },
+        {
+          "text": "Crispy",
+          "size": 31.072,
+          "width": 108,
+          "overflow": false
+        },
+        {
+          "text": "Pizza",
+          "size": 31.072,
+          "width": 90,
+          "overflow": false
+        },
+        {
+          "text": "Asia Touch",
+          "size": 31.072,
+          "width": 186,
+          "overflow": false
+        },
+        {
+          "text": "De prin lume Adunate",
+          "size": 31.072,
+          "width": 371,
+          "overflow": false
+        },
+        {
+          "text": "Platouri",
+          "size": 31.072,
+          "width": 138,
+          "overflow": false
+        },
+        {
+          "text": "Preparate din carne",
+          "size": 31.072,
+          "width": 337,
+          "overflow": false
+        },
+        {
+          "text": "Pește și fructe de mare",
+          "size": 31.072,
+          "width": 387,
+          "overflow": false
+        },
+        {
+          "text": "Garnituri",
+          "size": 31.072,
+          "width": 158,
+          "overflow": false
+        },
+        {
+          "text": "Sosuri",
+          "size": 31.072,
+          "width": 107,
+          "overflow": false
+        },
+        {
+          "text": "Desert",
+          "size": 31.072,
+          "width": 111,
+          "overflow": false
+        },
+        {
+          "text": "De aici, ne auzim la telefon.",
+          "size": 24.512,
+          "width": 363,
+          "overflow": false
+        },
+        {
+          "text": "Detalii despre preparat",
+          "size": 22.976,
+          "width": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-768",
+      "route": "/contact/",
+      "width": 768,
+      "scrollWidth": 768,
+      "headingSizes": [
+        {
+          "text": "Hai să ne vedem.",
+          "size": 50.08,
+          "width": 728,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 33.2898,
+          "width": 346,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-1440",
+      "route": "/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingSizes": [
+        {
+          "text": "Poftă deceva bun.",
+          "size": 100,
+          "width": 760,
+          "overflow": false
+        },
+        {
+          "text": "La noi, masa bunăvine cu voie bună.",
+          "size": 46.9602,
+          "width": 619,
+          "overflow": false
+        },
+        {
+          "text": "Greu de ales.Ușor de savurat.",
+          "size": 52,
+          "width": 456,
+          "overflow": false
+        },
+        {
+          "text": "O masă bună.Și încă o poveste.",
+          "size": 60,
+          "width": 560,
+          "overflow": false
+        },
+        {
+          "text": "Părerile voastre.Pe Google.",
+          "size": 52,
+          "width": 468,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 49.1547,
+          "width": 663,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-1440",
+      "route": "/meniu/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingSizes": [
+        {
+          "text": "Urmează-ți pofta.",
+          "size": 72,
+          "width": 678,
+          "overflow": false
+        },
+        {
+          "text": "Ciorbe",
+          "size": 34,
+          "width": 121,
+          "overflow": false
+        },
+        {
+          "text": "Supe",
+          "size": 34,
+          "width": 90,
+          "overflow": false
+        },
+        {
+          "text": "Pasta",
+          "size": 34,
+          "width": 101,
+          "overflow": false
+        },
+        {
+          "text": "Salatele casei",
+          "size": 34,
+          "width": 250,
+          "overflow": false
+        },
+        {
+          "text": "Burger",
+          "size": 34,
+          "width": 130,
+          "overflow": false
+        },
+        {
+          "text": "Specialities Burger",
+          "size": 34,
+          "width": 352,
+          "overflow": false
+        },
+        {
+          "text": "Burittos",
+          "size": 34,
+          "width": 152,
+          "overflow": false
+        },
+        {
+          "text": "Buckets",
+          "size": 34,
+          "width": 148,
+          "overflow": false
+        },
+        {
+          "text": "Crispy",
+          "size": 34,
+          "width": 118,
+          "overflow": false
+        },
+        {
+          "text": "Pizza",
+          "size": 34,
+          "width": 98,
+          "overflow": false
+        },
+        {
+          "text": "Asia Touch",
+          "size": 34,
+          "width": 204,
+          "overflow": false
+        },
+        {
+          "text": "De prin lume Adunate",
+          "size": 34,
+          "width": 406,
+          "overflow": false
+        },
+        {
+          "text": "Platouri",
+          "size": 34,
+          "width": 151,
+          "overflow": false
+        },
+        {
+          "text": "Preparate din carne",
+          "size": 34,
+          "width": 369,
+          "overflow": false
+        },
+        {
+          "text": "Pește și fructe de mare",
+          "size": 34,
+          "width": 423,
+          "overflow": false
+        },
+        {
+          "text": "Garnituri",
+          "size": 34,
+          "width": 173,
+          "overflow": false
+        },
+        {
+          "text": "Sosuri",
+          "size": 34,
+          "width": 118,
+          "overflow": false
+        },
+        {
+          "text": "Desert",
+          "size": 34,
+          "width": 121,
+          "overflow": false
+        },
+        {
+          "text": "De aici, ne auzim la telefon.",
+          "size": 30,
+          "width": 445,
+          "overflow": false
+        },
+        {
+          "text": "Detalii despre preparat",
+          "size": 27.68,
+          "width": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "chromium-1440",
+      "route": "/contact/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingSizes": [
+        {
+          "text": "Hai să ne vedem.",
+          "size": 72,
+          "width": 1376,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 49.1547,
+          "width": 663,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "webkit-390",
+      "route": "/",
+      "width": 390,
+      "scrollWidth": 390,
+      "headingSizes": [
+        {
+          "text": "Poftă deceva bun.",
+          "size": 49.799999,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "La noi, masa bunăvine cu voie bună.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Greu de ales.Ușor de savurat.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "O masă bună.Și încă o poveste.",
+          "size": 32,
+          "width": 299,
+          "overflow": false
+        },
+        {
+          "text": "Părerile voastre.Pe Google.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "webkit-390",
+      "route": "/meniu/",
+      "width": 390,
+      "scrollWidth": 390,
+      "headingSizes": [
+        {
+          "text": "Urmează-ți pofta.",
+          "size": 40,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Ciorbe",
+          "size": 24.834999,
+          "width": 88,
+          "overflow": false
+        },
+        {
+          "text": "Supe",
+          "size": 24.834999,
+          "width": 66,
+          "overflow": false
+        },
+        {
+          "text": "Pasta",
+          "size": 24.834999,
+          "width": 74,
+          "overflow": false
+        },
+        {
+          "text": "Salatele casei",
+          "size": 24.834999,
+          "width": 182,
+          "overflow": false
+        },
+        {
+          "text": "Burger",
+          "size": 24.834999,
+          "width": 95,
+          "overflow": false
+        },
+        {
+          "text": "Specialities Burger",
+          "size": 24.834999,
+          "width": 257,
+          "overflow": false
+        },
+        {
+          "text": "Burittos",
+          "size": 24.834999,
+          "width": 111,
+          "overflow": false
+        },
+        {
+          "text": "Buckets",
+          "size": 24.834999,
+          "width": 108,
+          "overflow": false
+        },
+        {
+          "text": "Crispy",
+          "size": 24.834999,
+          "width": 86,
+          "overflow": false
+        },
+        {
+          "text": "Pizza",
+          "size": 24.834999,
+          "width": 72,
+          "overflow": false
+        },
+        {
+          "text": "Asia Touch",
+          "size": 24.834999,
+          "width": 149,
+          "overflow": false
+        },
+        {
+          "text": "De prin lume Adunate",
+          "size": 24.834999,
+          "width": 297,
+          "overflow": false
+        },
+        {
+          "text": "Platouri",
+          "size": 24.834999,
+          "width": 110,
+          "overflow": false
+        },
+        {
+          "text": "Preparate din carne",
+          "size": 24.834999,
+          "width": 269,
+          "overflow": false
+        },
+        {
+          "text": "Pește și fructe de mare",
+          "size": 24.834999,
+          "width": 309,
+          "overflow": false
+        },
+        {
+          "text": "Garnituri",
+          "size": 24.834999,
+          "width": 126,
+          "overflow": false
+        },
+        {
+          "text": "Sosuri",
+          "size": 24.834999,
+          "width": 86,
+          "overflow": false
+        },
+        {
+          "text": "Desert",
+          "size": 24.834999,
+          "width": 88,
+          "overflow": false
+        },
+        {
+          "text": "De aici, ne auzim la telefon.",
+          "size": 22,
+          "width": 302,
+          "overflow": false
+        },
+        {
+          "text": "Detalii despre preparat",
+          "size": 19.51,
+          "width": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "webkit-390",
+      "route": "/contact/",
+      "width": 390,
+      "scrollWidth": 390,
+      "headingSizes": [
+        {
+          "text": "Hai să ne vedem.",
+          "size": 40,
+          "width": 362,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 32,
+          "width": 362,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "webkit-768",
+      "route": "/",
+      "width": 768,
+      "scrollWidth": 768,
+      "headingSizes": [
+        {
+          "text": "Poftă deceva bun.",
+          "size": 72.480003,
+          "width": 728,
+          "overflow": false
+        },
+        {
+          "text": "La noi, masa bunăvine cu voie bună.",
+          "size": 32.925781,
+          "width": 339,
+          "overflow": false
+        },
+        {
+          "text": "Greu de ales.Ușor de savurat.",
+          "size": 39.647999,
+          "width": 348,
+          "overflow": false
+        },
+        {
+          "text": "O masă bună.Și încă o poveste.",
+          "size": 43.040001,
+          "width": 402,
+          "overflow": false
+        },
+        {
+          "text": "Părerile voastre.Pe Google.",
+          "size": 39.647999,
+          "width": 728,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 33.289845,
+          "width": 346,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "webkit-768",
+      "route": "/meniu/",
+      "width": 768,
+      "scrollWidth": 768,
+      "headingSizes": [
+        {
+          "text": "Urmează-ți pofta.",
+          "size": 50.080002,
+          "width": 412,
+          "overflow": false
+        },
+        {
+          "text": "Ciorbe",
+          "size": 31.072001,
+          "width": 110,
+          "overflow": false
+        },
+        {
+          "text": "Supe",
+          "size": 31.072001,
+          "width": 83,
+          "overflow": false
+        },
+        {
+          "text": "Pasta",
+          "size": 31.072001,
+          "width": 93,
+          "overflow": false
+        },
+        {
+          "text": "Salatele casei",
+          "size": 31.072001,
+          "width": 228,
+          "overflow": false
+        },
+        {
+          "text": "Burger",
+          "size": 31.072001,
+          "width": 119,
+          "overflow": false
+        },
+        {
+          "text": "Specialities Burger",
+          "size": 31.072001,
+          "width": 321,
+          "overflow": false
+        },
+        {
+          "text": "Burittos",
+          "size": 31.072001,
+          "width": 139,
+          "overflow": false
+        },
+        {
+          "text": "Buckets",
+          "size": 31.072001,
+          "width": 135,
+          "overflow": false
+        },
+        {
+          "text": "Crispy",
+          "size": 31.072001,
+          "width": 108,
+          "overflow": false
+        },
+        {
+          "text": "Pizza",
+          "size": 31.072001,
+          "width": 90,
+          "overflow": false
+        },
+        {
+          "text": "Asia Touch",
+          "size": 31.072001,
+          "width": 186,
+          "overflow": false
+        },
+        {
+          "text": "De prin lume Adunate",
+          "size": 31.072001,
+          "width": 371,
+          "overflow": false
+        },
+        {
+          "text": "Platouri",
+          "size": 31.072001,
+          "width": 138,
+          "overflow": false
+        },
+        {
+          "text": "Preparate din carne",
+          "size": 31.072001,
+          "width": 337,
+          "overflow": false
+        },
+        {
+          "text": "Pește și fructe de mare",
+          "size": 31.072001,
+          "width": 387,
+          "overflow": false
+        },
+        {
+          "text": "Garnituri",
+          "size": 31.072001,
+          "width": 158,
+          "overflow": false
+        },
+        {
+          "text": "Sosuri",
+          "size": 31.072001,
+          "width": 107,
+          "overflow": false
+        },
+        {
+          "text": "Desert",
+          "size": 31.072001,
+          "width": 111,
+          "overflow": false
+        },
+        {
+          "text": "De aici, ne auzim la telefon.",
+          "size": 24.511999,
+          "width": 363,
+          "overflow": false
+        },
+        {
+          "text": "Detalii despre preparat",
+          "size": 22.976,
+          "width": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "name": "webkit-768",
+      "route": "/contact/",
+      "width": 768,
+      "scrollWidth": 768,
+      "headingSizes": [
+        {
+          "text": "Hai să ne vedem.",
+          "size": 50.080002,
+          "width": 728,
+          "overflow": false
+        },
+        {
+          "text": "Tu aduci compania.Noi punem masa.",
+          "size": 33.289845,
+          "width": 346,
+          "overflow": false
+        }
+      ]
+    }
+  ]
+}

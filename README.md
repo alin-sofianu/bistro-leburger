@@ -10,16 +10,20 @@ The owner controls the development server. On Windows, use `npm.cmd run dev` if 
 
 ## Content and assets
 
-- `src/data/menu.json`: 136 published products, 18 categories, original prices, descriptions, allergens and nutrition. Missing source prices remain absent.
+- `src/data/menu.json`: 150 menu cards across 18 categories, including 12 Ciorbe variants and 3 Supe variants promoted from the supplemental nutrition lists. All supplemental nutrition belongs to its matching product. Every product opens its own ingredients/allergens/nutrition modal; Ciorbe also retains visible nutrition descriptions. “Ciorba zilei — 26 Lei / 300/100g” is shared Ciorbe category information. Original descriptions, allergens and nutrition are retained. Missing source prices remain absent.
 - `src/data/project.html`: preserved original merger notice, including all nine tables. A public copy is under `public/documents/`.
 - `public/images/`: optimized original restaurant photography and posters extracted from the selected film.
 - `public/fonts/`: self-hosted Alfa Slab One for headings/display text and DM Sans for body text. Font licenses are included alongside the files.
+- `src/presentation.css`: shared bold borders, lime accents, card shadows, and compact spacing across desktop, tablet, and mobile layouts.
+- `src/components/MenuPage.jsx`: lazy-loaded menu, category controls, search and nutrition dialogs. The homepage price preview is generated from the same menu JSON by the Vite plugin.
+- `src/components/TasteStrip.jsx`: infinite category band with position-preserving pause/resume, mouse dragging, native touch swiping, horizontal wheel scrolling and keyboard navigation. Hover freezes playback without showing a scrollbar. The pause button enables manual scrolling; keyboard focus freezes playback while revealing focused links without a scrollbar. Reduced motion enables manual scrolling immediately.
+- `src/components/Nutrition.jsx`: shared nutrition rendering, per-product details buttons, and one native dialog with focus restoration, Escape/backdrop closing, and background scroll locking.
 - `src/components/Reviews.jsx`: Google reviews section with five verbatim highlights and the owner-provided rating/count. Google brand images are served locally; review sources are recorded in `research/reviews-sources.json`.
 - `research/media-brief.json`: asset provenance, final image prompt and cinematic film brief.
 
 Published source hours are daily 09:30–23:00. The supplied Maps snapshot says midnight; confirm the final hours before publishing. Review highlights combine owner-supplied Google reviews with publicly Google-attributed reviews on Restaurant Guru and Bookingham, preserving the published wording and ratings.
 
-Homepage supporting photos use WebP variants, reproducible with `node scripts/optimize-web-images.cjs`. The hero poster is preloaded early, with a separate mobile resource.
+Homepage supporting photos use responsive WebP variants, reproducible with `node scripts/optimize-web-images.cjs`. The WebP hero poster is preloaded early, with a separate mobile resource. `node scripts/optimize-fonts.cjs` losslessly compresses the complete local fonts to WOFF2 using `wawoff2` under `.cache/media-tools/`.
 
 ## Finished cinematic hero
 
@@ -39,8 +43,12 @@ The hero includes a pause/resume control, pauses offscreen or in a background ta
 
 `scripts/verify-hero.cjs` runs inside the browser verifier and checks actual decoded video, responsive dimensions, autoplay, pause/resume and loop playback. `scripts/verify-hero-states.cjs` checks offscreen behavior, source changes and error/preference fallbacks against the running development server. `scripts/verify-final-media.cjs` verifies the encoded files, audio removal, fast-start headers and frame differences at the loop seam. Results and screenshots are in `artifacts/qa/`.
 
-`scripts/audit-production.mjs` serves `dist/` temporarily on loopback and runs axe across all five pages plus a simulated mobile Lighthouse audit. It uses an isolated headless browser/profile and leaves the owner's development server and browser alone. The audit requires `axe-core`, `lighthouse` and their dependencies under `.cache/media-tools/node_modules/`. Reports are in `artifacts/audit/`; these are local measurements, not deployed-site guarantees.
+`scripts/audit-production.mjs` serves `dist/` temporarily on loopback and runs axe across all five pages plus Lighthouse. It uses an isolated headless browser/profile and leaves the owner's development server and browser alone. The audit requires `axe-core`, `lighthouse` and their dependencies under `.cache/media-tools/node_modules/`. Set `AUDIT_OUTPUT` for the report directory, `AUDIT_ROUTES` for comma-separated routes, and `AUDIT_DESKTOP=1` for desktop instead of simulated mobile. Reports are in `artifacts/audit/`; these are local measurements, not deployed-site guarantees.
+
+`scripts/audit-usability.mjs` checks seven browser/viewport profiles, all 150 nutrition payloads, responsive layouts, category controls, video behavior and fallbacks. `scripts/audit-interactions.mjs` covers native emulated taps/swipe, scrolled-dialog closing, keyboard access and zoom-equivalent reflow. Both require Playwright Core through `PLAYWRIGHT_MODULE` and WebKit through `QA_WEBKIT_PATH` (default `.cache/audit-browsers/webkit-2388/Playwright.exe`). Neither starts or modifies the owner's development server. Windows WebKit rejects this MP4 with media error 4; Safari video playback remains unverified, while Chromium decoding and WebKit poster fallback pass.
+
+`scripts/verify-marquee.cjs` checks pause/resume continuity, mouse dragging without accidental navigation, wheel scrolling, native emulated Android/tablet touch swipes, keyboard scrolling, category links and reduced motion. It uses the same Playwright/WebKit settings, serves the production build on an isolated loopback port, and writes results to `artifacts/qa/marquee/`.
 
 `npm.cmd run lint` checks the active code. Historical comparison tools are archived under `research/preview-tools/`. Nothing is deployed automatically.
 
-Recorded full-site mobile Lighthouse audit: performance 88, accessibility 100, best practices 100, SEO 100. Axe reported zero WCAG A/AA violations across the five pages. This measurement predates the later media revision; reports and desktop/mobile screenshots are retained under `artifacts/`.
+The [current launch audit](artifacts/audit/launch-audit.html) records mobile performance scores of 95/98/100/99/100 across home/menu/contact/merger/privacy, with 100 for accessibility, best practices and SEO. Desktop scores are 100 in every category on all five pages. The browser suites passed 675 checks; axe reported zero A/AA violations on five pages and representative open modals. These are emulated local lab results. Physical-device checks, iOS Safari video playback, source-hours confirmation and live hosting checks remain outside this completed scope. Rebuild the consolidated HTML/JSON report with `node scripts/summarize-launch-audit.mjs` after rerunning its source audits.

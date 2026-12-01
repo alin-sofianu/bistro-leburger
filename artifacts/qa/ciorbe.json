@@ -1,0 +1,57 @@
+{
+  "mode": "Production build in isolated headless browser; no server processes changed",
+  "ciorbeCards": 12,
+  "sharedInfo": {
+    "title": "Ciorba zilei",
+    "text": "26 Lei / 300/100g"
+  },
+  "dailySoupIsSeparateCard": false,
+  "allNutritionAndAllergensPreserved": true,
+  "searchPassed": true,
+  "totalMenuCards": 147,
+  "layouts": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "minHeight": 545.953125,
+      "maxHeight": 545.953125,
+      "contentFits": true,
+      "columns": 3
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "minHeight": 523.5625,
+      "maxHeight": 523.5625,
+      "contentFits": true,
+      "columns": 2
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "minHeight": 572.828125,
+      "maxHeight": 572.828125,
+      "contentFits": true,
+      "columns": 2
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "minHeight": 574.671875,
+      "maxHeight": 574.671875,
+      "contentFits": true,
+      "columns": 1
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "minHeight": 597.0625,
+      "maxHeight": 597.0625,
+      "contentFits": true,
+      "columns": 1
+    }
+  ],
+  "equalBurgerCardHeights": true,
+  "accessibilityViolations": 0,
+  "pageErrors": []
+}

@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "name": "chromium",
+      "width": 320,
+      "previewBlocks": 292,
+      "truncatedBlocks": 21
+    },
+    {
+      "name": "chromium",
+      "width": 390,
+      "previewBlocks": 292,
+      "truncatedBlocks": 11
+    },
+    {
+      "name": "chromium",
+      "width": 768,
+      "previewBlocks": 292,
+      "truncatedBlocks": 20
+    },
+    {
+      "name": "chromium",
+      "width": 1440,
+      "previewBlocks": 292,
+      "truncatedBlocks": 30
+    },
+    {
+      "name": "webkit",
+      "width": 320,
+      "previewBlocks": 292,
+      "truncatedBlocks": 22
+    },
+    {
+      "name": "webkit",
+      "width": 390,
+      "previewBlocks": 292,
+      "truncatedBlocks": 11
+    },
+    {
+      "name": "webkit",
+      "width": 768,
+      "previewBlocks": 292,
+      "truncatedBlocks": 11
+    },
+    {
+      "name": "webkit",
+      "width": 1440,
+      "previewBlocks": 292,
+      "truncatedBlocks": 16
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+.nutrition-trigger{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;margin-top:14px;padding:12px 0 0;border:0;border-top:1px solid var(--border-strong);background:transparent;color:var(--forest);font-size:.9375rem;font-weight:600;line-height:1.5;letter-spacing:.015em;text-align:left}
+.nutrition-trigger>span:first-child{min-width:0}
+.nutrition-trigger-icon{display:grid;place-items:center;flex-shrink:0;width:28px;height:28px;border:1px solid var(--forest);border-radius:50%;background:#e6edce;font-size:1.25rem;font-weight:400;line-height:1;transition:background .15s,color .15s}
+.nutrition-trigger:hover .nutrition-trigger-icon,.nutrition-trigger:focus-visible .nutrition-trigger-icon{background:#0AF62E;color:var(--cream)}
+.nutrition-dialog{--dialog-edge:18px;--dialog-bottom:22px;width:min(680px,calc(100% - 40px));max-width:680px;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);margin:auto;padding:0;overflow:hidden;border:2px solid var(--forest);border-radius:12px;background:var(--cream);color:var(--forest);box-shadow:7px 7px 0 #bdcf89,0 24px 80px #071b1273}
+.nutrition-dialog[open]{display:flex;flex-direction:column;animation:nutrition-dialog-in .16s ease-out}
+.nutrition-dialog::backdrop{background:#0b2118bd;backdrop-filter:blur(3px)}
+.nutrition-dialog-header{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:18px;align-items:start;flex-shrink:0;padding:24px 24px 20px;border-bottom:2px solid var(--forest);background:#edf1df}
+.nutrition-dialog-title-row{display:flex;flex-wrap:wrap;align-items:baseline;align-content:center;gap:6px 12px;min-width:0;min-height:44px}
+.nutrition-dialog-header h2{min-width:0;max-width:100%;font-size:clamp(1.375rem,1.1rem + .7vw,1.75rem);line-height:1.3;overflow-wrap:anywhere;text-wrap:balance}
+.nutrition-dialog-weight{flex-shrink:0;margin:0;color:var(--muted);font-size:.875rem;line-height:1.4;white-space:nowrap}
+.nutrition-dialog-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:2px solid var(--forest);border-radius:5px;background:var(--cream);color:var(--forest);box-shadow:2px 2px 0 #bdcf89;transition:background .15s,box-shadow .15s,transform .15s}
+.nutrition-dialog-close:hover{background:var(--lime)}
+.nutrition-dialog-close:active{transform:translate(2px,2px);box-shadow:0 0 0 transparent}
+.nutrition-dialog-body{min-height:0;padding:22px 24px 26px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;overflow-wrap:anywhere}
+.nutrition-dialog-body:focus-visible{outline:2px solid var(--accent);outline-offset:-6px}
+.nutrition-dialog-body h3{margin-bottom:12px;font:600 1rem/1.5 'DM Sans',sans-serif;letter-spacing:.015em}
+.nutrition-dialog-body p{font-size:1rem;line-height:1.65;color:var(--muted)}
+.nutrition-dialog-ingredients{margin-bottom:22px}
+.nutrition-dialog-facts dl{margin:0;border:1px solid var(--border-strong);border-radius:6px;overflow:hidden}
+.nutrition-dialog-facts dl>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start;padding:9px 12px;border-bottom:1px solid #b4c09f;font-size:.9375rem;line-height:1.5}
+.nutrition-dialog-facts dl>div:nth-child(even){background:#edf1df}
+.nutrition-dialog-facts dl>div:last-child{border-bottom:0}
+.nutrition-dialog-facts dt{color:var(--muted)}
+.nutrition-dialog-facts dd{min-width:0;margin:0;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.nutrition-dialog-facts>p{margin-top:16px;padding:12px 14px;border-left:3px solid var(--accent);background:#f0edde;font-size:.9375rem}
+.nutrition-dialog-facts strong{color:var(--forest)}
+.nutrition-dialog-note{padding:14px;border:1px solid var(--border-strong);border-radius:6px;background:#edf1df}
+@keyframes nutrition-dialog-in{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes nutrition-dialog-fullscreen-in{from{opacity:0}to{opacity:1}}
+@media(max-width:700px){
+  .nutrition-dialog-header{gap:12px;padding:18px 18px 16px}
+  .nutrition-dialog-header h2{font-size:clamp(1.125rem,1rem + .9vw,1.375rem)}
+  .nutrition-dialog-body{padding:18px 18px 22px}
+  .nutrition-dialog-facts dl>div{gap:12px;padding:8px 10px}
+}
+@media(max-height:500px){
+  .nutrition-dialog{--dialog-edge:16px;--dialog-bottom:16px}
+  .nutrition-dialog-header{padding:12px 16px;gap:12px}
+  .nutrition-dialog-header h2{font-size:1.125rem;line-height:1.3}
+  .nutrition-dialog-body{padding:16px}
+}
+@media(max-width:700px), (max-width:1000px) and (max-height:500px) and (pointer:coarse){
+  .nutrition-dialog{position:fixed;inset:0;width:100%;max-width:none;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;margin:0;border:0;border-radius:0;box-shadow:none}
+  .nutrition-dialog[open]{animation-name:nutrition-dialog-fullscreen-in}
+  .nutrition-dialog-header{padding:calc(var(--dialog-edge) + env(safe-area-inset-top,0px)) calc(var(--dialog-edge) + env(safe-area-inset-right,0px)) var(--dialog-edge) calc(var(--dialog-edge) + env(safe-area-inset-left,0px))}
+  .nutrition-dialog-body{flex:1;padding:var(--dialog-edge) calc(var(--dialog-edge) + env(safe-area-inset-right,0px)) calc(var(--dialog-bottom) + env(safe-area-inset-bottom,0px)) calc(var(--dialog-edge) + env(safe-area-inset-left,0px))}
+}

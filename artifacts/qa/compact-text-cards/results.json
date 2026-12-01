@@ -1,0 +1,355 @@
+{
+  "passed": true,
+  "result": [
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 494,
+          "plainHeight": 343
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 571,
+          "plainHeight": 370
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 495,
+          "plainHeight": 294
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 521,
+          "plainHeight": 294
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 647,
+          "plainHeight": 446
+        }
+      ]
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 540,
+          "plainHeight": 293
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 565,
+          "plainHeight": 344
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 515,
+          "plainHeight": 268
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 541,
+          "plainHeight": 268
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 642,
+          "plainHeight": 370
+        }
+      ]
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 640,
+        "height": 900
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 497,
+          "plainHeight": 346
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 573,
+          "plainHeight": 371
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 497,
+          "plainHeight": 295
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 522,
+          "plainHeight": 295
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 650,
+          "plainHeight": 448
+        }
+      ]
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 487,
+          "plainHeight": 294
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 539,
+          "plainHeight": 319
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 486,
+          "plainHeight": 266
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 513,
+          "plainHeight": 266
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 590,
+          "plainHeight": 370
+        }
+      ]
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "mobile": false,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 515,
+          "plainHeight": 515
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 566,
+          "plainHeight": 566
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 488,
+          "plainHeight": 488
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 539,
+          "plainHeight": 539
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 670,
+          "plainHeight": 670
+        }
+      ]
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 494,
+          "plainHeight": 343
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 571,
+          "plainHeight": 370
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 495,
+          "plainHeight": 294
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 521,
+          "plainHeight": 294
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 647,
+          "plainHeight": 446
+        }
+      ]
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 540,
+          "plainHeight": 293
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 565,
+          "plainHeight": 344
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 515,
+          "plainHeight": 268
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 541,
+          "plainHeight": 268
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 642,
+          "plainHeight": 395
+        }
+      ]
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 640,
+        "height": 900
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 497,
+          "plainHeight": 346
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 573,
+          "plainHeight": 371
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 497,
+          "plainHeight": 295
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 522,
+          "plainHeight": 295
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 650,
+          "plainHeight": 448
+        }
+      ]
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "mobile": true,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 487,
+          "plainHeight": 294
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 539,
+          "plainHeight": 319
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 486,
+          "plainHeight": 266
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 513,
+          "plainHeight": 266
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 590,
+          "plainHeight": 370
+        }
+      ]
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "mobile": false,
+      "mixed": [
+        {
+          "name": "Pasta",
+          "photoHeight": 515,
+          "plainHeight": 515
+        },
+        {
+          "name": "Burger",
+          "photoHeight": 566,
+          "plainHeight": 566
+        },
+        {
+          "name": "Burittos",
+          "photoHeight": 488,
+          "plainHeight": 488
+        },
+        {
+          "name": "Pizza",
+          "photoHeight": 539,
+          "plainHeight": 539
+        },
+        {
+          "name": "Platouri",
+          "photoHeight": 670,
+          "plainHeight": 670
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "environment": "Browser emulation only, isolated production files.",
+  "checks": [
+    {
+      "name": "iphone13-webkit native category tap",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit fullscreen food details",
+      "passed": true,
+      "detail": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 664
+      }
+    },
+    {
+      "name": "iphone13-webkit touch close after internal scrolling",
+      "passed": true,
+      "detail": {
+        "before": 515,
+        "after": {
+          "overflow": "",
+          "scrollY": 515
+        }
+      }
+    },
+    {
+      "name": "iphone13-webkit fullscreen Escape dismissal",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium native category tap",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium fullscreen food details",
+      "passed": true,
+      "detail": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 839
+      }
+    },
+    {
+      "name": "pixel7-chromium touch close after internal scrolling",
+      "passed": true,
+      "detail": {
+        "before": 439,
+        "after": {
+          "overflow": "",
+          "scrollY": 439
+        }
+      }
+    },
+    {
+      "name": "pixel7-chromium fullscreen Escape dismissal",
+      "passed": true
+    },
+    {
+      "name": "Pixel emulated native touch swipe scrolls category strip",
+      "passed": true
+    },
+    {
+      "name": "Skip link first in keyboard order",
+      "passed": true
+    },
+    {
+      "name": "Skip link reaches main content",
+      "passed": true
+    },
+    {
+      "name": "Manual video pause survives scroll and resize",
+      "passed": true
+    },
+    {
+      "name": "Runtime reduced motion stops and removes video",
+      "passed": true
+    },
+    {
+      "name": "Runtime motion preference can resume video",
+      "passed": true
+    },
+    {
+      "name": "Keyboard activates categories",
+      "passed": true
+    },
+    {
+      "name": "Keyboard scrolls modal nutrition content",
+      "passed": true
+    },
+    {
+      "name": "Escape restores trigger focus",
+      "passed": true
+    },
+    {
+      "name": "200% desktop zoom equivalent reflow /",
+      "passed": true,
+      "detail": {
+        "width": 720,
+        "scrollWidth": 720
+      }
+    },
+    {
+      "name": "200% desktop zoom equivalent reflow /meniu/",
+      "passed": true,
+      "detail": {
+        "width": 720,
+        "scrollWidth": 720
+      }
+    },
+    {
+      "name": "200% desktop zoom equivalent reflow /contact/",
+      "passed": true,
+      "detail": {
+        "width": 720,
+        "scrollWidth": 720
+      }
+    },
+    {
+      "name": "200% desktop zoom equivalent reflow /proiect-fuziune-market-prod-market-impact/",
+      "passed": true,
+      "detail": {
+        "width": 720,
+        "scrollWidth": 720
+      }
+    },
+    {
+      "name": "200% desktop zoom equivalent reflow /politica-de-confidentialitate/",
+      "passed": true,
+      "detail": {
+        "width": 720,
+        "scrollWidth": 720
+      }
+    }
+  ],
+  "passed": true
+}

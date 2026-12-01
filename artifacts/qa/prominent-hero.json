@@ -1,0 +1,98 @@
+{
+  "video": {
+    "src": "/videos/1.mp4?v=df634ed9e300",
+    "speed": 1,
+    "currentTime": 1.093532,
+    "muted": true,
+    "loop": true,
+    "paused": false
+  },
+  "parallaxResponds": true,
+  "reducedMotionPoster": true,
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "fold": 900,
+      "locationTop": 175.015625,
+      "headerBottom": 70,
+      "titleTop": 245.015625,
+      "titleBottom": 475.609375,
+      "actionsBottom": 650.984375,
+      "heroBottom": 814,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "fold": 1024,
+      "locationTop": 248.359375,
+      "headerBottom": 86,
+      "titleTop": 335.953125,
+      "titleBottom": 542.265625,
+      "actionsBottom": 717.640625,
+      "heroBottom": 938,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "fold": 844,
+      "locationTop": 135,
+      "headerBottom": 80,
+      "titleTop": 215.1875,
+      "titleBottom": 351.4375,
+      "actionsBottom": 498.21875,
+      "heroBottom": 776,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "fold": 667,
+      "locationTop": 100,
+      "headerBottom": 80,
+      "titleTop": 156,
+      "titleBottom": 288.59375,
+      "actionsBottom": 419.59375,
+      "heroBottom": 599,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "fold": 568,
+      "locationTop": 100,
+      "headerBottom": 80,
+      "titleTop": 174,
+      "titleBottom": 287.15625,
+      "actionsBottom": 418.15625,
+      "heroBottom": 500,
+      "overflow": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "fold": 390,
+      "locationTop": 111.5625,
+      "headerBottom": 64,
+      "titleTop": 163.5625,
+      "titleBottom": 238.4375,
+      "actionsBottom": 238.4375,
+      "heroBottom": 334,
+      "overflow": false
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "fold": 320,
+      "locationTop": 84,
+      "headerBottom": 64,
+      "titleTop": 152,
+      "titleBottom": 226.875,
+      "actionsBottom": 201.9375,
+      "heroBottom": 264,
+      "overflow": false
+    }
+  ]
+}

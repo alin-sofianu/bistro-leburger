@@ -9,6 +9,7 @@ export function Icon({ name, size = 20 }) {
     pause: <path d="M8 5v14M16 5v14" />,
     play: <path d="m8 5 11 7-11 7V5Z" />,
     chevron: <path d="m8 5 7 7-7 7" />,
+    asterisk: <path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5" />,
   }
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>
 }

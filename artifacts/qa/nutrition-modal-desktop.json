@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "keyboardOpen": true,
+  "focusTrapped": true,
+  "focusRestored": true,
+  "escapeClose": true,
+  "backdropClose": true,
+  "insideClickStaysOpen": true,
+  "backgroundInert": true,
+  "scrollPositionRestored": true,
+  "accessibilityViolations": 0
+}

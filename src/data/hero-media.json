@@ -4,13 +4,13 @@
     "width": 1280,
     "height": 720,
     "revision": "df634ed9e300",
-    "poster": "/images/hero-poster.jpg"
+    "poster": "/images/hero-poster.webp"
   },
   "mobile": {
     "src": "/videos/1.mp4",
     "width": 1280,
     "height": 720,
     "revision": "df634ed9e300",
-    "poster": "/images/hero-mobile.jpg"
+    "poster": "/images/hero-mobile.webp"
   }
 }

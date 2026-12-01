@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "profile": "desktop-chromium",
+      "passed": true,
+      "products": 150,
+      "pizzaResults": 14
+    },
+    {
+      "profile": "desktop-webkit",
+      "passed": true,
+      "products": 150,
+      "pizzaResults": 14
+    },
+    {
+      "profile": "android-chromium",
+      "passed": true,
+      "products": 150,
+      "pizzaResults": 14
+    },
+    {
+      "profile": "iphone-webkit",
+      "passed": true,
+      "products": 150,
+      "pizzaResults": 14
+    }
+  ]
+}

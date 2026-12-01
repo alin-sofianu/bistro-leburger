@@ -12,7 +12,7 @@
     "width": 1280,
     "height": 720,
     "revision": "df634ed9e300",
-    "poster": "/images/hero-poster.jpg",
+    "poster": "/images/hero-poster.webp",
     "duration": 7.856667,
     "bytes": 2887011,
     "sha256": "df634ed9e30017828debaa26046d16c7d8da6237f199e97cc69bf7472eddf912"
@@ -22,7 +22,7 @@
     "width": 1280,
     "height": 720,
     "revision": "df634ed9e300",
-    "poster": "/images/hero-mobile.jpg",
+    "poster": "/images/hero-mobile.webp",
     "duration": 7.856667,
     "bytes": 2887011,
     "sha256": "df634ed9e30017828debaa26046d16c7d8da6237f199e97cc69bf7472eddf912"

@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "result": [
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 915,
+        "height": 412
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "chromium",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "mobile": false,
+      "barHeight": 76,
+      "buttonHeight": 46,
+      "font": "20px"
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 915,
+        "height": 412
+      },
+      "mobile": true,
+      "barHeight": 64,
+      "buttonHeight": 44,
+      "font": "14px"
+    },
+    {
+      "name": "webkit",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "mobile": false,
+      "barHeight": 76,
+      "buttonHeight": 46,
+      "font": "20px"
+    }
+  ]
+}

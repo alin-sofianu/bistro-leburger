@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "profile": "desktop-chromium",
+      "passed": true,
+      "interactions": "mouse drag and wheel",
+      "pauseContinuityPx": 0.44000000000005457,
+      "resumeContinuityPx": 0
+    },
+    {
+      "profile": "desktop-webkit",
+      "passed": true,
+      "interactions": "mouse drag and wheel",
+      "pauseContinuityPx": 0.1437989999999445,
+      "resumeContinuityPx": 0
+    },
+    {
+      "profile": "tablet-chromium",
+      "passed": true,
+      "interactions": "native touch swipe",
+      "pauseContinuityPx": 1.5700000000001637,
+      "resumeContinuityPx": 0
+    },
+    {
+      "profile": "iphone-webkit",
+      "passed": true,
+      "interactions": "touch tap and native scroll offset",
+      "pauseContinuityPx": 0.9953609999997752,
+      "resumeContinuityPx": 0.546875
+    },
+    {
+      "profile": "android-chromium",
+      "passed": true,
+      "interactions": "native touch swipe",
+      "pauseContinuityPx": 1.7800000000002,
+      "resumeContinuityPx": 0
+    }
+  ],
+  "keyboardCategoryLinks": 18,
+  "reducedMotion": "passed",
+  "errors": []
+}

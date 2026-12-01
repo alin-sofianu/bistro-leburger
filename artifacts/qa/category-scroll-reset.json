@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "result": [
+    {
+      "name": "desktop-chromium",
+      "passed": true,
+      "scrollReset": "category change, active category tap, keyboard",
+      "search": "no extra scroll call"
+    },
+    {
+      "name": "desktop-webkit",
+      "passed": true,
+      "scrollReset": "category change, active category tap, keyboard",
+      "search": "no extra scroll call"
+    },
+    {
+      "name": "android",
+      "passed": true,
+      "scrollReset": "category change, active category tap, keyboard",
+      "search": "no extra scroll call"
+    },
+    {
+      "name": "iphone",
+      "passed": true,
+      "scrollReset": "category change, active category tap, keyboard",
+      "search": "no extra scroll call"
+    },
+    {
+      "name": "landscape",
+      "passed": true,
+      "scrollReset": "category change, active category tap, keyboard",
+      "search": "no extra scroll call"
+    },
+    {
+      "name": "reduced-motion",
+      "passed": true,
+      "scrollReset": "category change, active category tap, keyboard",
+      "search": "no extra scroll call"
+    }
+  ]
+}

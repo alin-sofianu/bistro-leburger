@@ -1,0 +1,2890 @@
+{
+  "environment": "Isolated local production build. Browser emulation only; no physical iPhone or Android device.",
+  "profiles": [
+    {
+      "name": "iphone13-webkit",
+      "browserVersion": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 664
+      },
+      "deviceScaleFactor": 3
+    },
+    {
+      "name": "iphone13-chromium-layout",
+      "browserVersion": "159.0.8154.6",
+      "viewport": {
+        "width": 390,
+        "height": 664
+      },
+      "deviceScaleFactor": 3
+    },
+    {
+      "name": "pixel7-chromium",
+      "browserVersion": "159.0.8154.6",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "deviceScaleFactor": 2.625
+    },
+    {
+      "name": "iphone13-landscape-webkit",
+      "browserVersion": "27.2",
+      "viewport": {
+        "width": 750,
+        "height": 342
+      },
+      "deviceScaleFactor": 3
+    },
+    {
+      "name": "pixel7-landscape-chromium",
+      "browserVersion": "159.0.8154.6",
+      "viewport": {
+        "width": 863,
+        "height": 360
+      },
+      "deviceScaleFactor": 2.625
+    },
+    {
+      "name": "desktop-chromium",
+      "browserVersion": "159.0.8154.6",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "deviceScaleFactor": 1
+    },
+    {
+      "name": "tablet-chromium",
+      "browserVersion": "159.0.8154.6",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "deviceScaleFactor": 1
+    }
+  ],
+  "checks": [
+    {
+      "name": "iphone13-webkit / one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit / canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit featured category links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 664,
+        "height": 664
+      }
+    },
+    {
+      "name": "iphone13-webkit unsupported codec uses readable poster",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit transform parallax",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit marquee pause",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit navigation opens",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit navigation Escape closes",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit all menu cards",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit responsive menu columns",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "iphone13-webkit category bar placement",
+      "passed": true,
+      "detail": "fixed"
+    },
+    {
+      "name": "iphone13-webkit category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category supe",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category pasta",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category burger",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category burittos",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category buckets",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category crispy",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category pizza",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category platouri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category garnituri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category sosuri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit category desert",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit search",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 13.94758129119873,
+        "y": 22.5006103515625,
+        "width": 362.10484790802,
+        "height": 633.1888427734375
+      }
+    },
+    {
+      "name": "iphone13-webkit reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit modal axe A/AA",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "iphone13-webkit modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 586.421875,
+        "barTop": 586
+      }
+    },
+    {
+      "name": "iphone13-webkit /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit directions links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-webkit no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "iphone13-webkit no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "iphone13-chromium-layout / one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout / canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout featured category links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 664,
+        "height": 664
+      }
+    },
+    {
+      "name": "iphone13-chromium-layout video normal speed",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout pause control available without overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout transform parallax",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout marquee pause",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout navigation opens",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout navigation Escape closes",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout all menu cards",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout responsive menu columns",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "iphone13-chromium-layout category bar placement",
+      "passed": true,
+      "detail": "fixed"
+    },
+    {
+      "name": "iphone13-chromium-layout category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category supe",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category pasta",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category burger",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category burittos",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category buckets",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category crispy",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category pizza",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category platouri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category garnituri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category sosuri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout category desert",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout search",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 14.7449951171875,
+        "y": 26.79998779296875,
+        "width": 360.510009765625,
+        "height": 630.4000244140625
+      }
+    },
+    {
+      "name": "iphone13-chromium-layout reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 585.953125,
+        "barTop": 586
+      }
+    },
+    {
+      "name": "iphone13-chromium-layout /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout directions links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-chromium-layout no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "iphone13-chromium-layout no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "pixel7-chromium / one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium / canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium featured category links",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 839,
+        "height": 839
+      }
+    },
+    {
+      "name": "pixel7-chromium decoded video, autoplay, pause/resume and loop",
+      "passed": true,
+      "detail": {
+        "status": "passed",
+        "width": 1280,
+        "height": 720,
+        "duration": 7.856667,
+        "muted": true,
+        "loop": true,
+        "inline": true,
+        "src": "/videos/1.mp4",
+        "revision": "df634ed9e300",
+        "decodedFrames": 16,
+        "checks": [
+          "autoplay",
+          "decoded frames",
+          "pause/resume",
+          "loop boundary"
+        ]
+      }
+    },
+    {
+      "name": "pixel7-chromium video normal speed",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium pause control available without overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium transform parallax",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium marquee pause",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium navigation opens",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium navigation Escape closes",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium all menu cards",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium responsive menu columns",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "pixel7-chromium category bar placement",
+      "passed": true,
+      "detail": "fixed"
+    },
+    {
+      "name": "pixel7-chromium category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category supe",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category pasta",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category burger",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category burittos",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category buckets",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category crispy",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category pizza",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category platouri",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category garnituri",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category sosuri",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium category desert",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium search",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 14.910003662109375,
+        "y": 28.11248779296875,
+        "width": 382.17999267578125,
+        "height": 802.7750244140625
+      }
+    },
+    {
+      "name": "pixel7-chromium reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium modal axe A/AA",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "pixel7-chromium modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-ciuperci-cu-afumatura",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-taraneasca-de-pui",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-fasole-300g",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-curcan",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-fasole-cu-ciolan",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-legume",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-perisoare",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-supa-de-pui-cu-galuste",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-de-cartofi-cu-afumatura",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-radauteana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-cu-spanac-si-bacon",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload ciorbe-ciorba-taraneasca-de-porc",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload supe-gulas-supa",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload supe-supa-crema-de-ciuperci",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload supe-supa-crema-de-rosii",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload supe-supa-crema-de-legume",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload supe-supa-crema-de-praz-cu-cartofi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-spaghetti-bolognese",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-penne-all-amatriciana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-penne-all-arrabiata-picant",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-penne-al-forno",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-spaghetti-carbonara",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-penne-ai-formaggi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-tagliatelle-primavera",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-spaghetti-con-frutti-di-mare",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-fettuccine-cu-nduja-crema-de-branza-si-lamaie-produs-picant",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-fettucine-cu-caracatita-produs-picant",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pasta-rigatoni-cu-pesto-crema-de-branza-si-bacon",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-leburger-cu-somon-fume-si-creveti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-leburger-cu-oua-de-prepelita",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-chef-leburger-cu-muschi-de-vita",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-tonno",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-greceasca",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-primavera",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-caesar",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload salatele-casei-salata-vegetariana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burger-american-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burger-american-hot-burger-produs-picant",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burger-american-burger-xxl",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burger-american-blue-cheeseburger-xxl",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burger-american-texas-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burger-american-ranch-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-gourmet-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-juicy-lucy",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-california-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-chicken-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-oyster-mushrooms-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-salmon-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-smash-burger-produs-picant",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload specialities-burger-premium-wagyu-burger",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burittos-burrito-de-porc",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burittos-burrito-de-pui",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burittos-burrito-de-vita",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload burittos-buritto-vegetarian",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload buckets-small-bistro-bucket",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload buckets-bistro-bucket",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload crispy-crochete-de-cascaval",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload crispy-aripioare-crispy-cu-cartofi-prajiti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload crispy-strips-de-pui-cu-cartofi-prajiti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-diavola-produs-picant",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-cotto-funghi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-quattro-stagioni",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-ai-formaggi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-al-tonno",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-ortolana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-gustosa",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-crudo-rucola-pomodorini",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-margherita",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-focaccia-simpla",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-focaccia-cu-mozzarella",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-pizza-gyros",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-pizza-al-pollo",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-pizza-con-carne",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload pizza-paine-de-casa-italieneasca",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload asia-touch-pachetele-de-primavara-10-bucati",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload asia-touch-noodles-cu-piept-de-pui-si-legume",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload asia-touch-noodles-cu-legume-si-creveti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload asia-touch-creveti-picanti-cu-orez",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload asia-touch-pui-chinezesc-cu-sos-de-soia",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload de-prin-lume-adunate-platou-oriental-platou-pentru-1-2-persoane-cu-humus-baba-ghanoush-salata-fattoush",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload de-prin-lume-adunate-mix-jerusalem",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload de-prin-lume-adunate-gyros",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload de-prin-lume-adunate-fajitas-de-pui",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload de-prin-lume-adunate-barcute-turcesti-cu-carne-si-branza",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platou-bruschete",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-antipasto-italia",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platou-mici-5-mici",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platou-grill-le-burger-pentru-2-persoane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platou-grill-le-burger-pentru-4-persoane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platoul-gurmandului-pentru-2-persoane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platoul-gurmandului-pentru-4-persoane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload platouri-platou-special-pentru-4-persoane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-cotlet-de-porc-umplut-cu-cascaval-si-invelit-in-bacon",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-tigaie-picanta",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-antricot-maturat-de-vita",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-tomahawk-de-porc-cu-cartofi-la-cuptor",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-muschi-de-vita-grill-diverse-origini-brazilia-romania-argentina",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-carne-de-la-garnita-cu-oua-alergate-si-muraturi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-traversa-de-porc-grill-le-club",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-tagliatta-di-vitello-cu-rosii-cherry-rucola-si-parmezan",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-snitel-de-porc",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-snitel-curcan",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-snitel-pui",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-pui-cu-smantana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-aripioare-picante-cu-cartofi-prajiti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-piept-de-curcan-grill",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload preparate-din-carne-piept-de-pui-grill",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-pastrav-la-gratar",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-file-somon-la-gratar-cu-mix-de-legume",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-dorada-mediteraneana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-macrou-la-gratar",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-inele-de-calamar-pane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-platou-tutto-mare",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-creveti-saganaki",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-fritto-misto",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-midii-in-sos-rosu",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-hamsie-sprot",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-caracatita-la-gratar-cu-cartofi-inabusiti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-lup-de-mare-la-gratar-cu-butter-lemon-sos",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-tigaie-mediteraneana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-platoul-pescarului-2-persoane",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload peste-si-fructe-de-mare-gavros-hamsie-greceasca-eviscerata-si-fara-cap",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-ciuperci-la-gratar-cu-usturoi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-cartofi-la-cuptor-cu-usturoi-si-cimbru",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-cartofi-prajiti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-cartofi-wedges",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-cartofi-dulci",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-cartofi-speciali",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-orez-basmati",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-broccoli-inabusit-cu-usturoi-si-ulei-de-masline",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-tempura-de-legume",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-legume-de-sezon-la-gratar",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-salata-verde",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-salata-varza",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-salata-rosii-si-castraveti",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-castraveti-gogosari-in-otet",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-ciuperci-marinate",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload garnituri-salata-alessandro",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload sosuri-sos-gorgonzola",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload sosuri-sos-tzatziki",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload sosuri-sos-bbq-le-club",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload sosuri-sos-usturoi",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload sosuri-sos-rosii",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-papanasi-cu-dulceata-si-smantana",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-lava-cake",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-clatite-cu-crema-pe-baza-de-cacao-lapte-si-alune-dulceata",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-tiramisu-clasic",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-tiramisu-fructe-de-padure",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-inghetata-artizanala",
+      "passed": true
+    },
+    {
+      "name": "Nutrition payload desert-cramble-cu-mere-si-scortisoara",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 760.828125,
+        "barTop": 761
+      }
+    },
+    {
+      "name": "pixel7-chromium /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium directions links",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-chromium no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "pixel7-chromium no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "iphone13-landscape-webkit / one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit / canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit featured category links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 342,
+        "height": 342
+      }
+    },
+    {
+      "name": "iphone13-landscape-webkit unsupported codec uses readable poster",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit transform parallax",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit marquee pause",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit all menu cards",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit responsive menu columns",
+      "passed": true,
+      "detail": 2
+    },
+    {
+      "name": "iphone13-landscape-webkit category bar placement",
+      "passed": true,
+      "detail": "fixed"
+    },
+    {
+      "name": "iphone13-landscape-webkit category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category supe",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category pasta",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category burger",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category burittos",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category buckets",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category crispy",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category pizza",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category platouri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category garnituri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category sosuri",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit category desert",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit search",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 38.5273323059082,
+        "y": 28.48291015625,
+        "width": 672.9453239440918,
+        "height": 298.86688232421875
+      }
+    },
+    {
+      "name": "iphone13-landscape-webkit reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 264.15625,
+        "barTop": 264
+      }
+    },
+    {
+      "name": "iphone13-landscape-webkit /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit directions links",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "iphone13-landscape-webkit no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "iphone13-landscape-webkit no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "pixel7-landscape-chromium / one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium / canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium featured category links",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 360,
+        "height": 360
+      }
+    },
+    {
+      "name": "pixel7-landscape-chromium video normal speed",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium pause control available without overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium transform parallax",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium marquee pause",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium all menu cards",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium responsive menu columns",
+      "passed": true,
+      "detail": 2
+    },
+    {
+      "name": "pixel7-landscape-chromium category bar placement",
+      "passed": true,
+      "detail": "fixed"
+    },
+    {
+      "name": "pixel7-landscape-chromium category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category supe",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category pasta",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category burger",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category burittos",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category buckets",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category crispy",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category pizza",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category platouri",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category garnituri",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category sosuri",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium category desert",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium search",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 96.60000610351562,
+        "y": 32.399993896484375,
+        "width": 669.8000183105469,
+        "height": 315.20001220703125
+      }
+    },
+    {
+      "name": "pixel7-landscape-chromium reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 281.984375,
+        "barTop": 282
+      }
+    },
+    {
+      "name": "pixel7-landscape-chromium /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium directions links",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "pixel7-landscape-chromium no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "pixel7-landscape-chromium no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "desktop-chromium / one h1",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium / canonical",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium featured category links",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 1000,
+        "height": 1000
+      }
+    },
+    {
+      "name": "desktop-chromium decoded video, autoplay, pause/resume and loop",
+      "passed": true,
+      "detail": {
+        "status": "passed",
+        "width": 1280,
+        "height": 720,
+        "duration": 7.856667,
+        "muted": true,
+        "loop": true,
+        "inline": true,
+        "src": "/videos/1.mp4",
+        "revision": "df634ed9e300",
+        "decodedFrames": 16,
+        "checks": [
+          "autoplay",
+          "decoded frames",
+          "pause/resume",
+          "loop boundary"
+        ]
+      }
+    },
+    {
+      "name": "desktop-chromium video normal speed",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium pause control available without overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium transform parallax",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium marquee pause",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium all menu cards",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium responsive menu columns",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "desktop-chromium category bar placement",
+      "passed": true,
+      "detail": "sticky"
+    },
+    {
+      "name": "desktop-chromium category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category supe",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category pasta",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category burger",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category burittos",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category buckets",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category crispy",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category pizza",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category platouri",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category garnituri",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category sosuri",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium category desert",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium search",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 385.1000061035156,
+        "y": 45.172332763671875,
+        "width": 669.8000183105469,
+        "height": 929.6553039550781
+      }
+    },
+    {
+      "name": "desktop-chromium reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium modal axe A/AA",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "desktop-chromium modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 1000.421875,
+        "barTop": 0
+      }
+    },
+    {
+      "name": "Desktop wheel scrolls categories horizontally",
+      "passed": true,
+      "detail": {
+        "before": 83,
+        "after": {
+          "scrollY": 83,
+          "left": 380
+        }
+      }
+    },
+    {
+      "name": "desktop-chromium /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium directions links",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "desktop-chromium no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "desktop-chromium no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "tablet-chromium / one h1",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium / no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium / canonical",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium / language and metadata",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium menu chunk deferred on homepage",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium featured category links",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium featured prices preserved",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium five attributed reviews",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium navbar hero marquee fill first viewport",
+      "passed": true,
+      "detail": {
+        "bottom": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "name": "tablet-chromium video normal speed",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium pause control available without overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium transform parallax",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium marquee pause",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium / no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /meniu/ one h1",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /meniu/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /meniu/ canonical",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /meniu/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium all menu cards",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium all nutrition triggers",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium responsive menu columns",
+      "passed": true,
+      "detail": 2
+    },
+    {
+      "name": "tablet-chromium category bar placement",
+      "passed": true,
+      "detail": "sticky"
+    },
+    {
+      "name": "tablet-chromium category ciorbe",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category supe",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category pasta",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category salatele-casei",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category burger",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category specialities-burger",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category burittos",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category buckets",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category crispy",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category pizza",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category asia-touch",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category de-prin-lume-adunate",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category platouri",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category preparate-din-carne",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category peste-si-fructe-de-mare",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category garnituri",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category sosuri",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium category desert",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium search",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium named modal and body scroll lock",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium modal fits screen",
+      "passed": true,
+      "detail": {
+        "x": 49.100006103515625,
+        "y": 62.09735107421875,
+        "width": 669.8000183105469,
+        "height": 919.8052978515625
+      }
+    },
+    {
+      "name": "tablet-chromium reverse Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium Tab remains in modal",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium modal focus restored",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium empty search feedback",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium footer clear of bottom categories",
+      "passed": true,
+      "detail": {
+        "footer": 1024.28125,
+        "barTop": 0
+      }
+    },
+    {
+      "name": "tablet-chromium /meniu/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /contact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /contact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /contact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /contact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium tap-to-call links",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium directions links",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /contact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /proiect-fuziune-market-prod-market-impact/ one h1",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /proiect-fuziune-market-prod-market-impact/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /proiect-fuziune-market-prod-market-impact/ canonical",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /proiect-fuziune-market-prod-market-impact/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium legal tables preserved",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /proiect-fuziune-market-prod-market-impact/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /politica-de-confidentialitate/ one h1",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /politica-de-confidentialitate/ no horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /politica-de-confidentialitate/ canonical",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /politica-de-confidentialitate/ language and metadata",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium /politica-de-confidentialitate/ no broken loaded images",
+      "passed": true
+    },
+    {
+      "name": "tablet-chromium no runtime exceptions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "tablet-chromium no failed HTTP responses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "reduced-motion readable poster fallback",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion no video download",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion disables parallax",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion disables marquee",
+      "passed": true
+    },
+    {
+      "name": "save-data readable poster fallback",
+      "passed": true
+    },
+    {
+      "name": "save-data no video download",
+      "passed": true
+    },
+    {
+      "name": "video-error readable poster fallback",
+      "passed": true
+    },
+    {
+      "name": "320px reflow /",
+      "passed": true
+    },
+    {
+      "name": "320px reflow /meniu/",
+      "passed": true
+    },
+    {
+      "name": "320px reflow /contact/",
+      "passed": true
+    },
+    {
+      "name": "320px reflow /proiect-fuziune-market-prod-market-impact/",
+      "passed": true
+    },
+    {
+      "name": "320px reflow /politica-de-confidentialitate/",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    {
+      "profile": "iphone13-webkit",
+      "test": "H.264 video playback",
+      "reason": "Windows WebKit rejected this H.264 MP4 with MEDIA_ERR_SRC_NOT_SUPPORTED (4). iOS Safari playback remains unverified.",
+      "mediaErrors": [
+        {
+          "code": 4,
+          "message": ""
+        }
+      ],
+      "canPlayType": "probably"
+    },
+    {
+      "profile": "iphone13-landscape-webkit",
+      "test": "H.264 video playback",
+      "reason": "Windows WebKit rejected this H.264 MP4 with MEDIA_ERR_SRC_NOT_SUPPORTED (4). iOS Safari playback remains unverified.",
+      "mediaErrors": [
+        {
+          "code": 4,
+          "message": ""
+        }
+      ],
+      "canPlayType": "probably"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

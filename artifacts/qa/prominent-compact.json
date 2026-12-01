@@ -1,0 +1,220 @@
+{
+  "mode": "Production build in isolated browser; no server processes changed",
+  "pages": [
+    {
+      "route": "/",
+      "layouts": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "72px",
+          "cardBorder": "2px",
+          "heroFold": 1000
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "60px",
+          "cardBorder": "2px",
+          "heroFold": 1000
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "60px",
+          "cardBorder": "2px",
+          "heroFold": 1000
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "44px",
+          "cardBorder": "2px",
+          "heroFold": 1000
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "44px",
+          "cardBorder": "2px",
+          "heroFold": 1000
+        }
+      ],
+      "accessibilityViolations": 0
+    },
+    {
+      "route": "/meniu/?category=ciorbe",
+      "layouts": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": "2px"
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": "2px"
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": "2px"
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": "2px"
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": "2px"
+        }
+      ],
+      "accessibilityViolations": 0
+    },
+    {
+      "route": "/contact/",
+      "layouts": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "48px",
+          "cardBorder": "2px"
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "60px",
+          "cardBorder": "2px"
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "60px",
+          "cardBorder": "2px"
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "36px",
+          "cardBorder": "2px"
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": "36px",
+          "cardBorder": "2px"
+        }
+      ],
+      "accessibilityViolations": 0
+    },
+    {
+      "route": "/politica-de-confidentialitate/",
+      "layouts": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        }
+      ],
+      "accessibilityViolations": 0
+    },
+    {
+      "route": "/proiect-fuziune-market-prod-market-impact/",
+      "layouts": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "headerFits": true,
+          "sectionPadding": null,
+          "cardBorder": null
+        }
+      ],
+      "accessibilityViolations": 0
+    }
+  ],
+  "menuSearchAndAccordions": true,
+  "equalCiorbeCards": true,
+  "mobileNavigation": true,
+  "pageErrors": [],
+  "brokenRequests": []
+}

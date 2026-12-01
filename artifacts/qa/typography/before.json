@@ -1,0 +1,617 @@
+[
+  {
+    "width": 390,
+    "route": "/",
+    "headings": [
+      {
+        "text": "Poftă deceva bun.",
+        "size": 65.52,
+        "height": 136.25
+      },
+      {
+        "text": "La noi, masa bunăvine cu voie bună.",
+        "size": 44.8,
+        "height": 197.0625
+      },
+      {
+        "text": "Greu de ales.Ușor de savurat.",
+        "size": 46.4,
+        "height": 153.140625
+      },
+      {
+        "text": "O masă bună.Și încă o poveste.",
+        "size": 49.6,
+        "height": 218.1875
+      },
+      {
+        "text": "Părerile voastre.Pe Google.",
+        "size": 30.4,
+        "height": 70.53125
+      },
+      {
+        "text": "Tu aduci compania.Noi punem masa.",
+        "size": 44.8,
+        "height": 197.0625
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/meniu/",
+    "headings": [
+      {
+        "text": "Urmează-ți pofta.",
+        "size": 56,
+        "height": 123.1875
+      },
+      {
+        "text": "Ciorbe",
+        "size": 37.6,
+        "height": 41.34375
+      },
+      {
+        "text": "Ciorba de ciuperci cu afumatura",
+        "size": 24,
+        "height": 57.59375
+      },
+      {
+        "text": "Ciorba taraneasca de pui",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Ciorba de fasole 300g",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Ciorba de curcan",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Ciorba de fasole cu ciolan",
+        "size": 24,
+        "height": 57.59375
+      },
+      {
+        "text": "Ciorba de legume",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Ciorba de perisoare",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Supa de pui cu galuste",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Ciorba de cartofi cu afumatura",
+        "size": 24,
+        "height": 57.59375
+      },
+      {
+        "text": "Ciorba radauteana",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Ciorba cu spanac si bacon",
+        "size": 24,
+        "height": 57.59375
+      },
+      {
+        "text": "Ciorba taraneasca de porc",
+        "size": 24,
+        "height": 57.59375
+      },
+      {
+        "text": "Supe",
+        "size": 37.6,
+        "height": 41.34375
+      },
+      {
+        "text": "Gulas supa",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Supa Crema de Ciuperci",
+        "size": 24,
+        "height": 57.59375
+      },
+      {
+        "text": "Supa crema de rosii",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Supa crema de legume",
+        "size": 24,
+        "height": 28.796875
+      },
+      {
+        "text": "Supa crema de praz cu cartofi",
+        "size": 24,
+        "height": 57.59375
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/contact/",
+    "headings": [
+      {
+        "text": "Hai să ne vedem.",
+        "size": 56,
+        "height": 123.1875
+      },
+      {
+        "text": "Tu aduci compania.Noi punem masa.",
+        "size": 44.8,
+        "height": 197.0625
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/proiect-fuziune-market-prod-market-impact/",
+    "headings": [
+      {
+        "text": "PROIECT FUZIUNE MARKET PROD – MARKET IMPACT",
+        "size": 38.4,
+        "height": 211.171875
+      },
+      {
+        "text": "PREAMBUL",
+        "size": 25.6,
+        "height": 28.140625
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/politica-de-confidentialitate/",
+    "headings": [
+      {
+        "text": "O vizită fără griji.",
+        "size": 41.6,
+        "height": 91.5
+      },
+      {
+        "text": "Despre această versiune a site-ului",
+        "size": 27.2,
+        "height": 59.84375
+      },
+      {
+        "text": "Fișiere și stocare",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Legături externe",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Contact",
+        "size": 27.2,
+        "height": 29.921875
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "headings": [
+      {
+        "text": "Poftă deceva bun.",
+        "size": 99.2,
+        "height": 206.3125
+      },
+      {
+        "text": "La noi, masa bunăvine cu voie bună.",
+        "size": 41.6,
+        "height": 183
+      },
+      {
+        "text": "Greu de ales.Ușor de savurat.",
+        "size": 48,
+        "height": 158.390625
+      },
+      {
+        "text": "O masă bună.Și încă o poveste.",
+        "size": 48,
+        "height": 105.59375
+      },
+      {
+        "text": "Părerile voastre.Pe Google.",
+        "size": 36.8,
+        "height": 85.34375
+      },
+      {
+        "text": "Tu aduci compania.Noi punem masa.",
+        "size": 40,
+        "height": 176
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/meniu/",
+    "headings": [
+      {
+        "text": "Urmează-ți pofta.",
+        "size": 59.2,
+        "height": 130.21875
+      },
+      {
+        "text": "Ciorbe",
+        "size": 44.8,
+        "height": 49.265625
+      },
+      {
+        "text": "Ciorba de ciuperci cu afumatura",
+        "size": 20,
+        "height": 48
+      },
+      {
+        "text": "Ciorba taraneasca de pui",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba de fasole 300g",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba de curcan",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba de fasole cu ciolan",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba de legume",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba de perisoare",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Supa de pui cu galuste",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba de cartofi cu afumatura",
+        "size": 20,
+        "height": 48
+      },
+      {
+        "text": "Ciorba radauteana",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba cu spanac si bacon",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Ciorba taraneasca de porc",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Supe",
+        "size": 44.8,
+        "height": 49.265625
+      },
+      {
+        "text": "Gulas supa",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Supa Crema de Ciuperci",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Supa crema de rosii",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Supa crema de legume",
+        "size": 20,
+        "height": 24
+      },
+      {
+        "text": "Supa crema de praz cu cartofi",
+        "size": 20,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/contact/",
+    "headings": [
+      {
+        "text": "Hai să ne vedem.",
+        "size": 59.2,
+        "height": 65.109375
+      },
+      {
+        "text": "Tu aduci compania.Noi punem masa.",
+        "size": 40,
+        "height": 176
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/proiect-fuziune-market-prod-market-impact/",
+    "headings": [
+      {
+        "text": "PROIECT FUZIUNE MARKET PROD – MARKET IMPACT",
+        "size": 32,
+        "height": 70.375
+      },
+      {
+        "text": "PREAMBUL",
+        "size": 25.6,
+        "height": 28.140625
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/politica-de-confidentialitate/",
+    "headings": [
+      {
+        "text": "O vizită fără griji.",
+        "size": 41.6,
+        "height": 45.75
+      },
+      {
+        "text": "Despre această versiune a site-ului",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Fișiere și stocare",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Legături externe",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Contact",
+        "size": 27.2,
+        "height": 29.921875
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "headings": [
+      {
+        "text": "Poftă deceva bun.",
+        "size": 110.88,
+        "height": 230.59375
+      },
+      {
+        "text": "La noi, masa bunăvine cu voie bună.",
+        "size": 57.6,
+        "height": 126.6875
+      },
+      {
+        "text": "Greu de ales.Ușor de savurat.",
+        "size": 60.48,
+        "height": 133.0625
+      },
+      {
+        "text": "O masă bună.Și încă o poveste.",
+        "size": 72,
+        "height": 158.375
+      },
+      {
+        "text": "Părerile voastre.Pe Google.",
+        "size": 54.72,
+        "height": 126.9375
+      },
+      {
+        "text": "Tu aduci compania.Noi punem masa.",
+        "size": 53.28,
+        "height": 117.21875
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/meniu/",
+    "headings": [
+      {
+        "text": "Urmează-ți pofta.",
+        "size": 86.4,
+        "height": 95.046875
+      },
+      {
+        "text": "Ciorbe",
+        "size": 44.8,
+        "height": 49.265625
+      },
+      {
+        "text": "Ciorba de ciuperci cu afumatura",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Ciorba taraneasca de pui",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Ciorba de fasole 300g",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Ciorba de curcan",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Ciorba de fasole cu ciolan",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Ciorba de legume",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Ciorba de perisoare",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Supa de pui cu galuste",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Ciorba de cartofi cu afumatura",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Ciorba radauteana",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Ciorba cu spanac si bacon",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Ciorba taraneasca de porc",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Supe",
+        "size": 44.8,
+        "height": 49.265625
+      },
+      {
+        "text": "Gulas supa",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Supa Crema de Ciuperci",
+        "size": 22.4,
+        "height": 53.75
+      },
+      {
+        "text": "Supa crema de rosii",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Supa crema de legume",
+        "size": 22.4,
+        "height": 26.875
+      },
+      {
+        "text": "Supa crema de praz cu cartofi",
+        "size": 22.4,
+        "height": 53.75
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/contact/",
+    "headings": [
+      {
+        "text": "Hai să ne vedem.",
+        "size": 86.4,
+        "height": 95.046875
+      },
+      {
+        "text": "Tu aduci compania.Noi punem masa.",
+        "size": 53.28,
+        "height": 117.21875
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/proiect-fuziune-market-prod-market-impact/",
+    "headings": [
+      {
+        "text": "PROIECT FUZIUNE MARKET PROD – MARKET IMPACT",
+        "size": 56,
+        "height": 123.1875
+      },
+      {
+        "text": "PREAMBUL",
+        "size": 25.6,
+        "height": 28.140625
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/politica-de-confidentialitate/",
+    "headings": [
+      {
+        "text": "O vizită fără griji.",
+        "size": 72,
+        "height": 79.1875
+      },
+      {
+        "text": "Despre această versiune a site-ului",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Fișiere și stocare",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Legături externe",
+        "size": 27.2,
+        "height": 29.921875
+      },
+      {
+        "text": "Contact",
+        "size": 27.2,
+        "height": 29.921875
+      }
+    ]
+  }
+]

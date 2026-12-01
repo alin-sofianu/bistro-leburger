@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "layouts": [
+    {
+      "width": 1920,
+      "columns": 4,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 1440,
+      "columns": 4,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 1280,
+      "columns": 4,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 1279,
+      "columns": 3,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 1024,
+      "columns": 3,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 1023,
+      "columns": 2,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 900,
+      "columns": 2,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 700,
+      "columns": 2,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 640,
+      "columns": 2,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 639,
+      "columns": 1,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 390,
+      "columns": 1,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    },
+    {
+      "width": 320,
+      "columns": 1,
+      "overflow": false,
+      "equalHeights": true,
+      "clippedTitles": [],
+      "priceOverlaps": []
+    }
+  ],
+  "menuProducts": 150,
+  "searchAndNutritionAccordions": true,
+  "accessibilityViolations": 0,
+  "pageErrors": []
+}

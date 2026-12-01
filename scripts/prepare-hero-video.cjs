@@ -21,18 +21,20 @@ function still(destination, filter) {
 }
 still('public/images/hero-poster.jpg');
 fs.copyFileSync(path.join(root, 'public/images/hero-poster.jpg'), path.join(root, 'public/images/hero-mobile.jpg'));
+execFileSync(ffmpeg, ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(root, 'public/images/hero-poster.jpg'), '-frames:v', '1', '-c:v', 'libwebp', '-quality', '82', '-compression_level', '6', path.join(root, 'public/images/hero-poster.webp')], { windowsHide: true });
+fs.copyFileSync(path.join(root, 'public/images/hero-poster.webp'), path.join(root, 'public/images/hero-mobile.webp'));
 still('public/og-image.jpg', 'scale=1200:-2:flags=lanczos,crop=1200:630');
 
 const shared = { src: '/videos/1.mp4', width: video.width, height: video.height, revision };
 const manifest = {
-  desktop: { ...shared, poster: '/images/hero-poster.jpg' },
-  mobile: { ...shared, poster: '/images/hero-mobile.jpg' },
+  desktop: { ...shared, poster: '/images/hero-poster.webp' },
+  mobile: { ...shared, poster: '/images/hero-mobile.webp' },
 };
 fs.writeFileSync(path.join(root, 'src/data/hero-media.json'), JSON.stringify(manifest, null, 2) + '\n');
 const indexFile = path.join(root, 'index.html');
 let html = fs.readFileSync(indexFile, 'utf8');
 for (const name of ['hero-poster', 'hero-mobile']) {
-  html = html.replace(new RegExp(`(href="/images/${name}\\.jpg)(?:\\?v=[^"]*)?"`), `$1?v=${revision}"`);
+  html = html.replace(new RegExp(`href="/images/${name}\\.(?:jpg|webp)(?:\\?v=[^"]*)?"`), `href="/images/${name}.webp?v=${revision}"`);
 }
 fs.writeFileSync(indexFile, html);
 if (hash(source) !== originalHash) throw new Error('The original video must remain unchanged');

@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "width": 320,
+      "height": 568,
+      "item": "de-prin-lume-adunate-platou-oriental-platou-pentru-1-2-persoane-cu-humus-baba-ghanoush-salata-fattoush",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "left": 12,
+        "right": 308,
+        "top": 12,
+        "bottom": 556,
+        "bodyHeight": 326,
+        "bodyScrollHeight": 710,
+        "closeTop": 32,
+        "closeBottom": 76,
+        "overflow": false
+      },
+      "internalTouchScroll": true,
+      "backgroundLocked": true,
+      "closeAfterScroll": true,
+      "backdropTap": true,
+      "focusRestored": true,
+      "accessibilityViolations": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "item": "burittos-burrito-de-vita",
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "left": 12,
+        "right": 378,
+        "top": 12,
+        "bottom": 832,
+        "bodyHeight": 667,
+        "bodyScrollHeight": 973,
+        "closeTop": 32,
+        "closeBottom": 76,
+        "overflow": false
+      },
+      "internalTouchScroll": true,
+      "backgroundLocked": true,
+      "closeAfterScroll": true,
+      "backdropTap": true,
+      "focusRestored": true,
+      "accessibilityViolations": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "item": "desert-clatite-cu-crema-pe-baza-de-cacao-lapte-si-alune-dulceata",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "left": 12,
+        "right": 308,
+        "top": 12,
+        "bottom": 556,
+        "bodyHeight": 349,
+        "bodyScrollHeight": 940,
+        "closeTop": 32,
+        "closeBottom": 76,
+        "overflow": false
+      },
+      "internalTouchScroll": true,
+      "backgroundLocked": true,
+      "closeAfterScroll": true,
+      "backdropTap": true,
+      "focusRestored": true,
+      "accessibilityViolations": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "item": "de-prin-lume-adunate-platou-oriental-platou-pentru-1-2-persoane-cu-humus-baba-ghanoush-salata-fattoush",
+      "geometry": {
+        "width": 844,
+        "height": 390,
+        "left": 82,
+        "right": 762,
+        "top": 20,
+        "bottom": 370,
+        "bodyHeight": 223,
+        "bodyScrollHeight": 618,
+        "closeTop": 34,
+        "closeBottom": 78,
+        "overflow": false
+      },
+      "internalTouchScroll": true,
+      "backgroundLocked": true,
+      "closeAfterScroll": true,
+      "backdropTap": true,
+      "focusRestored": true,
+      "accessibilityViolations": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "item": "pasta-fettuccine-cu-nduja-crema-de-branza-si-lamaie-produs-picant",
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "left": 12,
+        "right": 378,
+        "top": 177.015625,
+        "bottom": 666.984375,
+        "bodyHeight": 286,
+        "bodyScrollHeight": 286,
+        "closeTop": 197.015625,
+        "closeBottom": 241.015625,
+        "overflow": false
+      },
+      "internalTouchScroll": false,
+      "backgroundLocked": true,
+      "closeAfterScroll": true,
+      "backdropTap": true,
+      "focusRestored": true,
+      "accessibilityViolations": 0
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "touch": true,
+      "fixed": true,
+      "position": "fixed",
+      "barHeight": 78,
+      "footerUnobscured": true,
+      "pageErrors": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "fixed": true,
+      "position": "fixed",
+      "barHeight": 78,
+      "footerUnobscured": true,
+      "pageErrors": 0
+    },
+    {
+      "width": 700,
+      "height": 900,
+      "touch": true,
+      "fixed": true,
+      "position": "fixed",
+      "barHeight": 78,
+      "footerUnobscured": true,
+      "pageErrors": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "fixed": true,
+      "position": "fixed",
+      "barHeight": 78,
+      "footerUnobscured": true,
+      "pageErrors": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "fixed": false,
+      "position": "sticky",
+      "barHeight": 76,
+      "footerUnobscured": true,
+      "pageErrors": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "fixed": false,
+      "position": "sticky",
+      "barHeight": 76,
+      "footerUnobscured": true,
+      "pageErrors": 0
+    }
+  ],
+  "touchSwipeAndCategorySelection": true
+}

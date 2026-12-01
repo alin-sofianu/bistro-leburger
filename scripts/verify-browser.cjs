@@ -6,7 +6,7 @@ const { verifyHero } = require('./verify-hero.cjs');
 
 async function serveBuild(context) {
   if (process.env.QA_BUILD !== '1') return;
-  const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.ttf': 'font/ttf', '.xml': 'application/xml', '.txt': 'text/plain', '.mp4': 'video/mp4' };
+  const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain', '.mp4': 'video/mp4' };
   await context.route('http://localhost:5173/**', async route => {
     const pathname = decodeURIComponent(new URL(route.request().url()).pathname);
     let file = path.resolve('dist', '.' + pathname);
@@ -43,12 +43,14 @@ async function serveBuild(context) {
   await page.waitForTimeout(800);
   await page.screenshot({ path: 'artifacts/qa/desktop-menu.png' });
   await page.goto('http://localhost:5173/meniu/', { waitUntil: 'networkidle' });
-  assert.equal(await page.locator('.menu-item').count(), 136);
+  assert.equal(await page.locator('.menu-item').count(), 150);
   await page.getByRole('textbox', { name: 'Caută un preparat în meniu' }).fill('gourmet');
   assert.equal(await page.locator('.menu-item').count(), 1);
   await page.getByText('Ingrediente, alergeni & valori nutriționale', { exact: false }).click();
-  assert.equal(await page.locator('.nutrition[open]').count(), 1);
+  assert.equal(await page.locator('#nutrition-dialog[open]').count(), 1);
   await page.screenshot({ path: 'artifacts/qa/menu-search-nutrition.png' });
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#nutrition-dialog[open]').count(), 0);
   await page.getByRole('textbox').fill('xxxxxxxxxxxxxxxx');
   assert.ok(await page.getByRole('heading', { name: 'N-am găsit această poftă.' }).isVisible());
   await page.getByRole('button', { name: 'Vezi tot meniul', exact: true }).click();
@@ -102,7 +104,7 @@ async function serveBuild(context) {
     await page.goto('http://localhost:5173/', { waitUntil: 'networkidle' });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `No overflow at ${width}px`);
   }
-  const result = { passed: true, mode: process.env.QA_BUILD === '1' ? 'production files, isolated browser routing' : 'development server', desktop: '1440×1000', mobile: '320px / 390px / 768px', products: 136, errors, broken, checks: ['parallax', 'search', 'categories', 'nutrition', 'mobile navigation', 'phone links', 'map links', 'legal tables', 'reduced motion', 'horizontal overflow'], video: { desktop: desktopVideo, mobile: mobileVideo, reducedMotion: 'passed', saveData: 'passed' }, cinematicHeroComplete: desktopVideo.status === 'passed' && mobileVideo.status === 'passed' };
+  const result = { passed: true, mode: process.env.QA_BUILD === '1' ? 'production files, isolated browser routing' : 'development server', desktop: '1440×1000', mobile: '320px / 390px / 768px', products: 150, errors, broken, checks: ['parallax', 'search', 'categories', 'nutrition', 'mobile navigation', 'phone links', 'map links', 'legal tables', 'reduced motion', 'horizontal overflow'], video: { desktop: desktopVideo, mobile: mobileVideo, reducedMotion: 'passed', saveData: 'passed' }, cinematicHeroComplete: desktopVideo.status === 'passed' && mobileVideo.status === 'passed' };
   fs.writeFileSync('artifacts/qa/result.json', JSON.stringify(result, null, 2));
   console.log(JSON.stringify(result, null, 2));
   await browser.close();

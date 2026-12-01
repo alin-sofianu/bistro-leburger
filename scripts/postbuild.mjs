@@ -15,6 +15,8 @@ for (const route of routes) {
     .replace(/(<meta name="description" content=")[^"]*/, `$1${escape(route.description)}`)
     .replace(/(<meta property="og:title" content=")[^"]*/, `$1${escape(route.title)}`)
     .replace(/(<meta property="og:description" content=")[^"]*/, `$1${escape(route.description)}`)
+    .replace(/(<meta name="twitter:title" content=")[^"]*/, `$1${escape(route.title)}`)
+    .replace(/(<meta name="twitter:description" content=")[^"]*/, `$1${escape(route.description)}`)
     .replace(/(<meta property="og:url" content=")[^"]*/, `$1${url}`)
     .replace(/(<link rel="canonical" href=")[^"]*/, `$1${url}`)
     .replace(/\s*<link rel="preload" href="\/images\/hero-[^"]+"[^>]*>/g, '')

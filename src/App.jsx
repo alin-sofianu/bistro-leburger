@@ -1,9 +1,13 @@
-import { useEffect, useRef, useState } from 'react'
-import menu from './data/menu.json'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import menuPrices from 'virtual:menu-prices'
 import './App.css'
 import Hero from './components/Hero.jsx'
+import TasteStrip from './components/TasteStrip.jsx'
 import Reviews from './components/Reviews.jsx'
 import { Icon, BurgerMark } from './components/Icons.jsx'
+import './presentation.css'
+
+const MenuPage = lazy(() => import('./components/MenuPage.jsx'))
 
 const PHONE = '0725 205 132'
 const MAP_LINK = 'https://www.google.com/maps/dir/?api=1&destination=Bistro+Le+Burger+Bulevardul+Dem+Radulescu+32+Ramnicu+Valcea'
@@ -21,7 +25,7 @@ function Header({ current }) {
     document.addEventListener('keydown', close)
     return () => document.removeEventListener('keydown', close)
   }, [open])
-  return <header className="site-header"><div className="header-inner"><Brand/><nav className={`navigation ${open ? 'is-open' : ''}`} aria-label="Navigare principală"><a href="/#bistro" onClick={() => setOpen(false)}>Bistroul nostru</a><a href="/meniu/" aria-current={current === 'menu' ? 'page' : undefined}>Meniu</a><a href="/contact/" aria-current={current === 'contact' ? 'page' : undefined}>Contact</a></nav><a className="header-phone" href="tel:+40725205132"><Icon name="phone" size={17}/><span>{PHONE}</span></a><a className="button button-small header-book" href="tel:+40725205132">Rezervă o masă</a><button className="mobile-menu" aria-label={open ? 'Închide meniul' : 'Deschide meniul'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <Icon name="close"/> : <span className="menu-lines"><i/><i/></span>}</button></div></header>
+  return <header className="site-header"><div className="header-inner"><Brand/><nav className={`navigation ${open ? 'is-open' : ''}`} aria-label="Navigare principală"><a href="/meniu/" aria-current={current === 'menu' ? 'page' : undefined}>Meniu</a><a href="/#bistro" onClick={() => setOpen(false)}>Bistroul nostru</a><a href="/contact/" aria-current={current === 'contact' ? 'page' : undefined}>Contact</a></nav><a className="header-phone" href="tel:+40725205132"><Icon name="phone" size={17}/><span>{PHONE}</span></a><a className="button button-small header-book" href="tel:+40725205132">Rezervă o masă</a><button className="mobile-menu" aria-label={open ? 'Închide meniul' : 'Deschide meniul'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <Icon name="close"/> : <span className="menu-lines"><i/><i/></span>}</button></div></header>
 }
 
 function useMotion(root) {
@@ -66,7 +70,7 @@ const marqueeChapters = [
   { label: 'CIORBE', id: 'ciorbe' },
   { label: 'SUPE', id: 'supe' },
   { label: 'PASTA', id: 'pasta' },
-  { label: 'SAILATELE CASEI', id: 'salatele-casei' },
+  { label: 'SALATELE CASEI', id: 'salatele-casei' },
   { label: 'BURGER', id: 'burger' },
   { label: 'SPECIALITIES BURGER', id: 'specialities-burger' },
   { label: 'BURITTOS', id: 'burittos' },
@@ -83,53 +87,21 @@ const marqueeChapters = [
   { label: 'DESERT', id: 'desert' },
 ]
 
-function TasteStrip() {
-  const [paused, setPaused] = useState(false)
-
-  return (
-    <div className={`taste-strip${paused ? ' is-paused' : ''}`}>
-      <div className="taste-strip-viewport" tabIndex={0} role="region" aria-label="Capitolele meniului">
-        <div className="taste-strip-track">
-          {[0, 1].map(copy => (
-            <ul className="taste-strip-group" key={copy} aria-hidden={copy === 1 ? true : undefined}>
-              {marqueeChapters.map(chapter => (
-                <li className="taste-strip-item" key={chapter.id}>
-                  <a href={`/meniu/?category=${chapter.id}`} tabIndex={copy === 1 ? -1 : undefined}>{chapter.label}</a>
-                  <span className="strip-star" aria-hidden="true">✳</span>
-                </li>
-              ))}
-            </ul>
-          ))}
-        </div>
-      </div>
-      <button
-        className="taste-strip-control"
-        type="button"
-        onClick={() => setPaused(value => !value)}
-        aria-label={paused ? 'Reia derularea categoriilor' : 'Pauză derularea categoriilor'}
-        title={paused ? 'Reia derularea' : 'Pauză'}
-      >
-        <Icon name={paused ? 'play' : 'pause'} size={17}/>
-      </button>
-    </div>
-  )
-}
-
 function About() {
   return <section id="bistro" className="about section-pad container"><div className="about-copy" data-reveal><span className="eyebrow">MAI MULT DECÂT UN BURGER</span><h2>La noi, masa bună<br/>vine cu <em>voie bună.</em></h2><p>Sunt zile de burger, zile de pizza și zile în care vrei să descoperi ceva nou. La Bistro Le Burger, toate își găsesc locul la aceeași masă.</p><p>Ne găsești pe Bulevardul Dem Rădulescu, într-un loc pentru prânzuri tihnite, seri cu prietenii și povești care mai cer o porție.</p><a className="underlined-link" href="/contact/">Fă-ne o vizită <Icon name="pin" size={18}/></a><div className="about-signature">Cu poftă, <span>Le Burger</span></div></div><div className="about-visual" data-parallax data-reveal><div className="about-photo"><img src="/images/interior.webp" alt="Focul din șemineul Bistro Le Burger" loading="lazy" width="900" height="1100" data-depth="0.1"/></div><span className="photo-note">LOCUL NOSTRU. MOMENTELE TALE.</span><div className="about-stamp"><span>Ne vedem</span><em>La Bistro</em><span>RÂMNICU VÂLCEA</span></div></div></section>
 }
 
 const featured = [
-  { name: 'Gourmet burger', image: '/images/gourmet.webp', category: 'BURGERI', text: 'Vită Black Angus, cheddar, bacon și sos Le Burger.', lookup: 'gourmet' },
-  { name: 'Pizza Gyros', image: '/images/pizza.webp', category: 'PIZZA', text: 'Pentru serile în care pofta se împarte felie cu felie.', lookup: 'pizza gyros' },
-  { name: 'Spaghetti Carbonara', image: '/images/pasta.webp', category: 'PASTE', text: 'Un clasic care își găsește mereu locul la masă.', lookup: 'spaghetti carbonara' },
+  { name: 'Gourmet burger', image: '/images/gourmet.webp', category: 'BURGERI', categoryId: 'burger', text: 'Vită Black Angus, cheddar, bacon și sos Le Burger.', lookup: 'gourmet' },
+  { name: 'Pizza Gyros', image: '/images/pizza.webp', category: 'PIZZA', categoryId: 'pizza', text: 'Pentru serile în care pofta se împarte felie cu felie.', lookup: 'pizza gyros' },
+  { name: 'Spaghetti Carbonara', image: '/images/pasta.webp', category: 'PASTE', categoryId: 'pasta', text: 'Un clasic care își găsește mereu locul la masă.', lookup: 'spaghetti carbonara' },
 ]
 
 function MenuPreview() {
-  const all = menu.flatMap((category) => category.items)
-  return <section className="menu-preview section-pad"><div className="container"><div className="section-heading" data-reveal><div><span className="eyebrow">CEVA PENTRU FIECARE POFTĂ</span><h2>Greu de ales.<br/><em>Ușor de savurat.</em></h2></div><div className="section-heading-aside"><p>De la primul burger la ultima felie.<br/>Găsește-ți următoarea alegere preferată.</p><a href="/meniu/" className="button button-outline">Vezi tot meniul</a></div></div><div className="featured-grid">{featured.map((dish) => {
+  const all = menuPrices
+  return <section className="menu-preview section-pad"><div className="container"><div className="section-heading" data-reveal><div><span className="eyebrow">CEVA PENTRU FIECARE POFTĂ</span><h2>Greu de ales.<br/><em>Ușor de savurat.</em></h2></div><div className="section-heading-aside"><a href="/meniu/" className="button button-outline">Vezi tot meniul</a></div></div><div className="featured-grid">{featured.map((dish) => {
     const item = all.find((item) => item.name.toLowerCase().includes(dish.lookup))
-    return <a className="featured-card" href={`/meniu/?q=${encodeURIComponent(dish.name)}`} key={dish.name} data-reveal><div className="featured-image"><img src={dish.image} alt={dish.name} loading="lazy" width="800" height="600"/><span className="dish-category">{dish.category}</span><span className="dish-open"><Icon name="chevron"/></span></div><div className="featured-detail"><h3>{dish.name}</h3>{item?.priceValue != null && <span className="featured-price">{item.priceValue} <small>lei</small></span>}</div><p>{dish.text}</p></a>
+    return <a className="featured-card" href={`/meniu/?category=${dish.categoryId}`} key={dish.name} data-reveal><div className="featured-image"><img src={dish.image} srcSet={`${dish.image.replace(".webp", "-480.webp")} 480w, ${dish.image.replace(".webp", "-720.webp")} 720w, ${dish.image} 1100w`} sizes="(max-width: 700px) calc(100vw - 28px), (max-width: 900px) calc((100vw - 74px) / 3), (max-width: 1200px) calc((100vw - 92px) / 3), 560px" alt={dish.name} loading="lazy" width="1100" height="731"/><span className="dish-category">{dish.category}</span><span className="dish-open"><Icon name="chevron"/></span></div><div className="featured-detail"><h3 className="truncate-lines">{dish.name}</h3>{item?.priceValue != null && <span className="featured-price">{item.priceValue} <small>lei</small></span>}</div><p className="truncate-lines">{dish.text}</p></a>
   })}</div><div className="menu-note"><BurgerMark/><span>La bistro, la pachet sau acasă.<br/><strong>Pofta bună nu ține cont de loc.</strong></span><a href="tel:+40725205132"><Icon name="phone" size={18}/> Comandă telefonic</a></div></div></section>
 }
 
@@ -146,35 +118,6 @@ function Footer() {
   return <footer className="footer"><div className="container"><div className="footer-top"><Brand footer/><p>Mâncare bună.<br/>Oameni dragi. <em>LeBurger.</em></p><a href="tel:+40725205132" className="footer-call">Hai să ne auzim.<span>{PHONE}</span></a></div><div className="footer-bottom"><span>© {year} Bistro Le Burger</span><div><a href="/meniu/">Meniu</a><a href="/contact/">Contact</a><a href="/politica-de-confidentialitate/">Confidențialitate</a><a href="/proiect-fuziune-market-prod-market-impact/">Proiect fuziune</a></div><span>CU POFTĂ, DIN RÂMNICU VÂLCEA.</span></div></div></footer>
 }
 
-function NutritionContent({ nutrition }) {
-  return <><h4>Valori nutriționale / {nutrition.basis || '100 g'}</h4>{nutrition.values?.length > 0 ? <dl>{nutrition.values.map((value, i) => <div key={i}><dt>{value.label}</dt><dd>{value.value}</dd></div>)}</dl> : <p>{nutrition.text}</p>}{nutrition.allergens && <p><strong>Alergeni:</strong> {nutrition.allergens}</p>}{nutrition.additives && <p><strong>Aditivi:</strong> {nutrition.additives}</p>}</>
-}
-
-function Nutrition({ item }) {
-  return <details className="nutrition"><summary>Ingrediente, alergeni & valori nutriționale <span>+</span></summary><div>{item.description && <p>{item.description}</p>}{item.nutrition ? <NutritionContent nutrition={item.nutrition}/> : <p>Pentru informații despre alergeni și valori nutriționale, te rugăm să ne contactezi înainte de a comanda.</p>}</div></details>
-}
-
-function MenuPage() {
-  const [query, setQuery] = useState(new URLSearchParams(location.search).get('q') || '')
-  const [category, setCategory] = useState(() => {
-    const requested = new URLSearchParams(location.search).get('category')
-    return menu.some(group => group.id === requested) ? requested : 'all'
-  })
-  const categoryList = useRef(null)
-  useEffect(() => {
-    const list = categoryList.current
-    const selected = list?.querySelector('[aria-pressed="true"]')
-    if (!selected) return
-    const button = selected.getBoundingClientRect()
-    const bounds = list.getBoundingClientRect()
-    list.scrollTo({ left: list.scrollLeft + button.left - bounds.left - (list.clientWidth - button.width) / 2, behavior: 'instant' })
-  }, [category])
-  const normalize = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-  const filtered = menu.map((group) => ({ ...group, items: group.items.filter((item) => normalize(`${item.name} ${item.description}`).includes(normalize(query))) })).filter((group) => (category === 'all' || category === group.id) && group.items.length)
-  const count = filtered.reduce((sum, group) => sum + group.items.length, 0)
-  return <><section className="page-intro container"><span className="eyebrow">MENIUL BISTRO LE BURGER</span><div className="page-intro-row"><h1>Urmează-ți <em>pofta.</em></h1><p>Burgeri, pizza, paste și multe motive<br/>să mai vii o dată.</p></div></section><section className="full-menu container"><div className="menu-tools"><label className="menu-search"><Icon name="search"/><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Ce ți-ar plăcea să mănânci?" aria-label="Caută un preparat în meniu"/>{query && <button onClick={() => setQuery('')} aria-label="Șterge căutarea"><Icon name="close" size={17}/></button>}</label><span className="menu-result-count" aria-live="polite">{count} {count === 1 ? 'preparat' : 'preparate'}</span></div><div ref={categoryList} className="category-list" role="group" aria-label="Categorii din meniu"><button className={category === 'all' ? 'selected' : ''} onClick={() => setCategory('all')} aria-pressed={category === 'all'}>Tot meniul</button>{menu.map((group) => <button key={group.id} className={category === group.id ? 'selected' : ''} onClick={() => setCategory(group.id)} aria-pressed={category === group.id}>{group.name}</button>)}</div><p className="menu-source-note">Prețuri în lei. Pentru disponibilitate sau cerințe alimentare speciale, te rugăm să ne contactezi.</p>{filtered.length ? filtered.map((group) => <section key={group.id} className="menu-category"><div className="category-heading"><h2>{group.name}</h2><span>{group.items.length} {group.items.length === 1 ? 'preparat' : 'preparate'}</span></div>{group.description && <p className="category-description">{group.description}</p>}<div className="menu-items">{group.items.map((item) => <article className="menu-item" key={item.id}>{item.image && <img className="menu-item-image" src={item.localImage || item.image} alt={item.name} loading="lazy" width="400" height="300"/>}<div className="menu-item-body"><div className="menu-item-top"><h3>{item.name}</h3>{item.priceValue != null && <span className="item-price">{item.priceValue}<small> lei</small></span>}</div>{item.weight && <span className="item-weight">{item.weight}</span>}{item.description && <p className="item-description">{item.description}</p>}<Nutrition item={item}/></div></article>)}</div>{group.nutritionGroups?.length > 0 && <details className="category-nutrition"><summary>Informații nutriționale suplimentare · {group.name}</summary>{group.nutritionGroups.map((variant, i) => <div key={i}><h4>{variant.name}</h4><NutritionContent nutrition={variant.nutrition}/></div>)}</details>}</section>) : <div className="empty-search"><BurgerMark/><h2>N-am găsit această poftă.</h2><p>Încearcă „burger”, „pizza” sau alege altă categorie.</p><button className="button button-outline" onClick={() => { setQuery(''); setCategory('all') }}>Vezi tot meniul</button></div>}<div className="menu-order-banner"><div><span className="eyebrow light">ȚI-AM FĂCUT POFTĂ?</span><h2>De aici, ne auzim la telefon.</h2></div><a href="tel:+40725205132" className="button button-cream"><Icon name="phone" size={18}/>{PHONE}</a></div></section></>
-}
-
 function accessibleLegalMarkup(html) {
   let table = 0
   return html.replace(/<figure\b/g, () => `<figure tabindex="0" role="region" aria-label="Tabel ${++table} din proiectul de fuziune"`)
@@ -188,7 +131,7 @@ function ProjectPage() {
     fetch('/documents/proiect-fuziune.html', { signal: controller.signal }).then((r) => { if (!r.ok) throw new Error('Document unavailable'); return r.text() }).then(setContent).catch((e) => { if (e.name !== 'AbortError') setFailed(true) })
     return () => controller.abort()
   }, [])
-  return <section className="legal-page container"><span className="eyebrow">INFORMAȚII PUBLICE · 30.01.2025</span>{content ? <article className="legal-document" dangerouslySetInnerHTML={{ __html: accessibleLegalMarkup(content) }}/> : <><h1>Proiect fuziune Market Prod – Market Impact</h1><p role="status">{failed ? 'Documentul nu a putut fi încărcat.' : 'Se încarcă documentul…'}</p>{failed && <a href="https://www.bistroleburger.ro/proiect-fuziune-market-prod-market-impact/">Consultă documentul original</a>}</>}</section>
+  return <section className="legal-page project-page container"><span className="eyebrow">INFORMAȚII PUBLICE · 30.01.2025</span>{content ? <article className="legal-document" dangerouslySetInnerHTML={{ __html: accessibleLegalMarkup(content) }}/> : <><h1>Proiect fuziune Market Prod – Market Impact</h1><p role="status">{failed ? 'Documentul nu a putut fi încărcat.' : 'Se încarcă documentul…'}</p>{failed && <a href="https://www.bistroleburger.ro/proiect-fuziune-market-prod-market-impact/">Consultă documentul original</a>}</>}</section>
 }
 
 function PrivacyPage() {
@@ -204,7 +147,7 @@ function App() {
     const titles = { home: 'Bistro Le Burger | Poftă de ceva bun în Râmnicu Vâlcea', menu: 'Meniu — Burgeri, pizza & paste | Bistro Le Burger', contact: 'Contact & program | Bistro Le Burger, Râmnicu Vâlcea', project: 'Proiect fuziune Market Prod – Market Impact | Bistro Le Burger', privacy: 'Confidențialitate | Bistro Le Burger', missing: 'Pagina nu a fost găsită | Bistro Le Burger' }
     document.title = titles[current]
   }, [current])
-  return <div ref={root} className={current === 'home' ? 'home-page' : undefined}><a className="skip-link" href="#main">Sari la conținut</a><Header current={current}/><main id="main">{current === 'home' ? <><Hero directionsUrl={MAP_LINK}/><TasteStrip/><About/><MenuPreview/><Atmosphere/><Reviews reviewLink={REVIEW_LINK}/><Visit/></> : current === 'menu' ? <MenuPage/> : current === 'contact' ? <><section className="contact-intro container"><span className="eyebrow">UN TELEFON. O MASĂ. O VIZITĂ.</span><h1>Hai să ne <em>vedem.</em></h1></section><Visit contact/></> : current === 'project' ? <ProjectPage/> : current === 'privacy' ? <PrivacyPage/> : <section className="empty-search container"><h1>Ne-am rătăcit puțin.</h1><a className="button" href="/">Înapoi la bistro</a></section>}</main><Footer/></div>
+  return <div ref={root} className={current === 'home' ? 'home-page' : current === 'menu' ? 'menu-page' : undefined}><a className="skip-link" href="#main">Sari la conținut</a><Header current={current}/><main id="main">{current === 'home' ? <><Hero directionsUrl={MAP_LINK}/><TasteStrip chapters={marqueeChapters}/><About/><MenuPreview/><Atmosphere/><Reviews reviewLink={REVIEW_LINK}/><Visit/></> : current === 'menu' ? <Suspense fallback={<section className="page-loading container" role="status">Se încarcă meniul…</section>}><MenuPage phone={PHONE}/></Suspense> : current === 'contact' ? <><section className="contact-intro container"><span className="eyebrow">UN TELEFON. O MASĂ. O VIZITĂ.</span><h1>Hai să ne <em>vedem.</em></h1></section><Visit contact/></> : current === 'project' ? <ProjectPage/> : current === 'privacy' ? <PrivacyPage/> : <section className="empty-search container"><h1>Ne-am rătăcit puțin.</h1><a className="button" href="/">Înapoi la bistro</a></section>}</main><Footer/></div>
 }
 
 export default App

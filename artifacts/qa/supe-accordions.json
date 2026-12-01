@@ -1,0 +1,37 @@
+{
+  "mode": "Production build in isolated browser; no server processes changed",
+  "supeCards": 5,
+  "newSoupCards": 3,
+  "supplementalDetailsAttached": true,
+  "all131NutritionRecordsRendered": true,
+  "ciorbePresentationPreserved": true,
+  "layouts": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "equalHeights": true,
+      "contentFits": true
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "equalHeights": true,
+      "contentFits": true
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "equalHeights": true,
+      "contentFits": true
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "equalHeights": true,
+      "contentFits": true
+    }
+  ],
+  "accessibilityViolations": 0,
+  "searchPassed": true,
+  "pageErrors": []
+}

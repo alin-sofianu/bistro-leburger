@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "sticky": true,
+      "wheelForwardAndReverse": true,
+      "horizontalWheel": true,
+      "pageStaysStillOverBar": true,
+      "pageScrollsOutsideBar": true,
+      "zoomAllowed": true,
+      "lineAndPageUnits": true,
+      "categorySelection": true
+    },
+    {
+      "width": 390,
+      "sticky": true,
+      "wheelForwardAndReverse": true,
+      "horizontalWheel": true,
+      "pageStaysStillOverBar": true,
+      "pageScrollsOutsideBar": true,
+      "zoomAllowed": true,
+      "lineAndPageUnits": true,
+      "categorySelection": true
+    }
+  ],
+  "pageErrors": [],
+  "passiveListenerWarnings": []
+}

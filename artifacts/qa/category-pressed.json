@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "input": "mouse",
+      "pressedTranslation": [
+        2,
+        2
+      ],
+      "shadowCollapsed": true,
+      "releasedTranslation": [
+        0,
+        0
+      ],
+      "categorySelectionPassed": true,
+      "reducedMotionRespected": true,
+      "keyboardPress": true
+    },
+    {
+      "input": "touch",
+      "pressedTranslation": [
+        2,
+        2
+      ],
+      "shadowCollapsed": true,
+      "releasedTranslation": [
+        0,
+        0
+      ],
+      "categorySelectionPassed": true,
+      "reducedMotionRespected": true,
+      "swipeCancellation": true
+    }
+  ]
+}

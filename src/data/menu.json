@@ -5,21 +5,16 @@
     "description": "",
     "items": [
       {
-        "id": "ciorbe-ciorba-zilei",
-        "name": "Ciorba zilei",
-        "price": "26",
-        "priceValue": 26,
-        "priceText": "26 Lei / 300/100g",
+        "id": "ciorbe-ciorba-de-ciuperci-cu-afumatura",
+        "name": "Ciorba de ciuperci cu afumatura",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
         "currency": "RON",
-        "weight": "300/100g",
+        "weight": "",
         "description": "",
         "image": null,
-        "nutrition": null
-      }
-    ],
-    "nutritionGroups": [
-      {
-        "name": "Ciorba de ciuperci cu afumatura",
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -66,7 +61,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-taraneasca-de-pui",
         "name": "Ciorba taraneasca de pui",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -113,7 +117,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-de-fasole-300g",
         "name": "Ciorba de fasole 300g",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -156,7 +169,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-de-curcan",
         "name": "Ciorba de curcan",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -203,7 +225,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-de-fasole-cu-ciolan",
         "name": "Ciorba de fasole cu ciolan",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -238,7 +269,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-de-legume",
         "name": "Ciorba de legume",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -285,7 +325,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-de-perisoare",
         "name": "Ciorba de perisoare",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -332,7 +381,16 @@
         }
       },
       {
+        "id": "ciorbe-supa-de-pui-cu-galuste",
         "name": "Supa de pui cu galuste",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -379,7 +437,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-de-cartofi-cu-afumatura",
         "name": "Ciorba de cartofi cu afumatura",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -426,7 +493,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-radauteana",
         "name": "Ciorba radauteana",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -473,7 +549,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-cu-spanac-si-bacon",
         "name": "Ciorba cu spanac si bacon",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -520,7 +605,16 @@
         }
       },
       {
+        "id": "ciorbe-ciorba-taraneasca-de-porc",
         "name": "Ciorba taraneasca de porc",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
+        "nutritionAsDescription": true,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -566,7 +660,12 @@
           "text": "Kcal: 96,53\nKj: 403,50\nGrasimi: 2,57\nAcizi grasi saturati: 0,84\nCarb: 8,13\nZaharuri: 2,67\nFibre: 1,88\nProteine: 10,10\nSare: 0,06"
         }
       }
-    ]
+    ],
+    "nutritionGroups": [],
+    "sharedInfo": {
+      "title": "Ciorba zilei",
+      "text": "26 Lei / 300/100g"
+    }
   },
   {
     "id": "supe",
@@ -583,24 +682,6 @@
         "weight": "300g",
         "description": "pulpa vita 180g, cartofi 100g, ceapa 50g, ardei kapia 65g, sos rosii 50g, condimente vita, sare, apa, ulei de masline",
         "image": null,
-        "nutrition": null
-      },
-      {
-        "id": "supe-supa-crema-de-ciuperci",
-        "name": "Supa Crema de Ciuperci",
-        "price": "20",
-        "priceValue": 20,
-        "priceText": "20 Lei / 300g",
-        "currency": "RON",
-        "weight": "300g",
-        "description": "ciuperci 125g, ceapa rosie 30g, patrunjel, crema pentru gatit Gran Cucina - 63g, ulei de masline, lamaie",
-        "image": null,
-        "nutrition": null
-      }
-    ],
-    "nutritionGroups": [
-      {
-        "name": "Gulas supa",
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -647,7 +728,15 @@
         }
       },
       {
-        "name": "Supa crema de ciuperci",
+        "id": "supe-supa-crema-de-ciuperci",
+        "name": "Supa Crema de Ciuperci",
+        "price": "20",
+        "priceValue": 20,
+        "priceText": "20 Lei / 300g",
+        "currency": "RON",
+        "weight": "300g",
+        "description": "ciuperci 125g, ceapa rosie 30g, patrunjel, crema pentru gatit Gran Cucina - 63g, ulei de masline, lamaie",
+        "image": null,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -694,7 +783,15 @@
         }
       },
       {
+        "id": "supe-supa-crema-de-rosii",
         "name": "Supa crema de rosii",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -741,7 +838,15 @@
         }
       },
       {
+        "id": "supe-supa-crema-de-legume",
         "name": "Supa crema de legume",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -788,7 +893,15 @@
         }
       },
       {
+        "id": "supe-supa-crema-de-praz-cu-cartofi",
         "name": "Supa crema de praz cu cartofi",
+        "price": null,
+        "priceValue": null,
+        "priceText": "",
+        "currency": "RON",
+        "weight": "",
+        "description": "",
+        "image": null,
         "nutrition": {
           "basis": "100g produs",
           "values": [
@@ -834,7 +947,8 @@
           "text": "Kcal: 76,66\nKj: 320,44\nGrasimi: 3,06\nAcizi grasi saturati: 0,45\nCarb: 11,13\nZaharuri: 1,68\nFibre: 1,4\nProteine: 1,66\nSare: 0,05\nAlergeni lactoza"
         }
       }
-    ]
+    ],
+    "nutritionGroups": []
   },
   {
     "id": "pasta",
@@ -1777,7 +1891,7 @@
   {
     "id": "burger",
     "name": "Burger",
-    "description": "Burger preparat în casă",
+    "description": "",
     "items": [
       {
         "id": "burger-american-burger",
@@ -2120,7 +2234,7 @@
   {
     "id": "specialities-burger",
     "name": "Specialities Burger",
-    "description": "Burger preparat în casă",
+    "description": "",
     "items": [
       {
         "id": "specialities-burger-gourmet-burger",

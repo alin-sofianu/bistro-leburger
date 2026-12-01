@@ -162,7 +162,7 @@ export default function Hero({ directionsUrl }) {
       <div className="hero-content container" data-depth="0.09">
         <a className="hero-location" href={directionsUrl} target="_blank" rel="noopener noreferrer">
           <span className="hero-location-identity">
-            <span className="hero-location-star" aria-hidden="true">✳</span>
+            <span className="hero-location-star" aria-hidden="true"><Icon name="asterisk" size={24}/></span>
             <span className="hero-location-label">
               <span>BISTRO LE BURGER</span>
               <span className="hero-location-city"><span aria-hidden="true">·</span> RÂMNICU VÂLCEA</span>
@@ -178,6 +178,11 @@ export default function Hero({ directionsUrl }) {
         </div>
       </div>
       <div className="hero-seal" data-depth="0.15"><span>GUST BUN</span><BurgerMark/><span>COMPANIE BUNĂ</span></div>
+      {allowed && ready && !failed && (
+        <button className="motion-toggle hero-motion-toggle" type="button" onClick={toggle} aria-label={playing ? 'Pauză film de fundal' : 'Redă filmul de fundal'}>
+          <Icon name={playing ? 'pause' : 'play'} size={16}/>{playing ? 'Pauză' : 'Redă'}
+        </button>
+      )}
       {/* <div className="hero-bottom container">
         <a href={directionsUrl} target="_blank" rel="noopener noreferrer"><Icon name="pin" size={17}/> Bulevardul Dem Rădulescu 32</a>
         <span className="hero-scroll"><span/> FĂ LOC POFTEI</span>

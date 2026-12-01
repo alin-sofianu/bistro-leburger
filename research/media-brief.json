@@ -41,7 +41,7 @@
   },
   "originalPhotography": "Restaurant food and interior photographs recovered from the owner's original bistroleburger.ro website.",
   "hoursSource": "https://www.bistroleburger.ro/contact/ — daily 09:30–23:00. Owner-provided Maps snapshot says midnight; confirm before publishing.",
-  "menuSource": "https://www.bistroleburger.ro/meniu/ — 136 products, 18 categories. Missing prices omitted.",
+  "menuSource": "https://www.bistroleburger.ro/meniu/ — 150 menu cards across 18 categories. Supplemental nutrition is attached to its matching product, including 12 Ciorbe and 3 Supe variants promoted to cards. Ingredients, allergens, additives and nutritional values are available in per-product modals; Ciorbe retains inline nutrition descriptions. The owner confirmed Ciorba zilei — 26 Lei / 300/100g is shared category information rather than a separate item. Missing prices omitted.",
   "reviewsSource": "Verbatim owner-supplied Google Maps excerpts plus publicly Google-attributed reviews. Author, rating, source and attribution notes are recorded in research/reviews-sources.json. Rating snapshot retained at 4.4 / 745 reviews.",
   "originalPosterBrief": {
     "mode": "Built-in image_gen",
